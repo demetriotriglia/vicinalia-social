@@ -1,0 +1,705 @@
+{
+ "versione": 1,
+ "post": [
+  {
+   "slug": "milano-quartieri",
+   "data": "2026-10-14 15:00",
+   "rubrica": "Comune della settimana",
+   "testo": "Isola è 69ª su 75 quartieri di Milano per vivibilità.\nBrera è prima, con 94 su 100.\n\nAbbiamo messo in fila i quartieri di Milano con l'indice di vivibilità di Vicinalia.\n\nIn testa ci sono Brera (94), Duomo (92), poi Sarpi, Magenta San Vittore e Porta Genova a pari merito (90).\n\nIn fondo Monluè Ponte Lambro (63), Chiaravalle (62) e Parco Forlanini Cavriano (60).\n\nIsola si ferma a 72, come Niguarda Ca' Granda.\n\nL'indice guarda otto caratteristiche del posto: servizi raggiungibili a piedi, trasporti, verde, rischi naturali, qualità dell'aria, rumore di ferrovie, grandi strade e aerei, edifici della zona, connessione internet.\n\nNel calcolo non entrano i prezzi delle case né i dati su chi abita nel quartiere.\n\nIl punteggio di ogni quartiere è la mediana delle sue sezioni di censimento, pesata sui residenti. In pratica metà degli abitanti vive in zone con un punteggio più alto e metà in zone con un punteggio più basso.\n\nDentro lo stesso quartiere le strade possono cambiare parecchio, e anche un quartiere in fondo alla classifica può avere vie ottime.\n\nSe stai valutando una casa, cerca l'indirizzo su Vicinalia: vedi gratis l'indice della zona in cui si trova.\n\nClassifica completa: https://lnkd.in/dqW69yGr\n\nIl tuo quartiere è dove te lo aspettavi?",
+   "fonti": [
+    "indice di vivibilità Vicinalia per sezione di censimento (CC BY-SA 4.0, include la pericolosità idraulica IdroGEO ISPRA 2026); Comune di Milano, NIL del PGT Milano 2030 (CC BY 3.0 IT); Istat, censimento 2021 (CC BY 4.0). Calcolo del 30 settembre 2026. Fuori classifica i quartieri con meno di 1.000 residenti."
+   ],
+   "immagine": "sito/2026-10-14-milano-quartieri.jpg",
+   "alt": "Classifica della vivibilità dei quartieri di Milano secondo l'indice Vicinalia: Brera prima con 94, Isola 69ª su 75 con 72, Parco Forlanini Cavriano ultima con 60.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "aree-percorse-dal-fuoco",
+   "data": "2026-10-15 16:00",
+   "rubrica": "Per chi lavora nel settore",
+   "testo": "Un rogito può essere nullo per un incendio di dodici anni fa.\n\nSuccede quando l'atto riguarda aree o immobili in un bosco o in un pascolo percorso dal fuoco e non richiama il vincolo. Per quindici anni dall'incendio la legge impone di scriverlo in ogni compravendita, pena la nullità.\n\nIl vincolo vieta per quindici anni di cambiare la destinazione dell'area. Nei primi dieci anni vieta anche nuovi edifici, salvo quelli già previsti dal piano urbanistico prima dell'incendio.\n\nSe prendi un incarico su una casa in collina o ai margini di un bosco, conviene saperlo subito.\n\nNel report di Vicinalia il tema \"Aree percorse dal fuoco\" ti dice se il terreno è stato bruciato, in che anno e a che distanza, dai rilievi da satellite di Copernicus. Basta l'indirizzo, oppure foglio e particella.\n\nIl riferimento che fa fede resta il catasto delle aree percorse dal fuoco, che ogni Comune deve tenere e aggiornare ogni anno. Se il report segnala un incendio, è il documento da chiedere al Comune.\n\nCosì la domanda arriva all'inizio dell'incarico, quando c'è ancora tempo per recuperare i documenti e avvisare chi vende e chi compra.\n\nRiferimento normativo: Legge 21 novembre 2000, n. 353, art. 10, commi 1 e 2 (testo vigente dal 9 novembre 2021, consultato su Normattiva).\n\nIl report per agenzie e tecnici: https://lnkd.in/efh7gW_3",
+   "fonti": [],
+   "immagine": "sito/2026-10-15-aree-percorse-dal-fuoco.jpg",
+   "alt": "Linea del tempo dopo un incendio di un bosco o di un pascolo: per 10 anni vietati nuovi edifici, fino a 15 anni nessun cambio di destinazione e vincolo da richiamare nell'atto di compravendita, pena la nullità. Legge 353/2000, art. 10.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "prezzi-dichiarati-rogiti",
+   "data": "2026-10-16 14:00",
+   "rubrica": "Metodo, attualità o regola poco conosciuta",
+   "testo": "I prezzi scritti nei rogiti della zona in cui stai cercando casa si possono vedere su una mappa, vendita per vendita, fino a cinque anni indietro.\n\nIl servizio è dell'Agenzia delle Entrate e si chiama \"Consultazione valori immobiliari dichiarati\". Entri nell'area riservata con SPID o CNS e cerchi la zona: sulla mappa compaiono le case vendute. Per ognuna trovi il prezzo dichiarato nell'atto con il mese e l'anno, insieme a categoria e consistenza catastale. I nomi di chi ha comprato e venduto restano fuori.\n\nNel report di Vicinalia il valore della casa che stai guardando non lo trovi, per scelta. Mettiamo l'intervallo ufficiale dei prezzi della zona, quello dell'Agenzia delle Entrate. Nella parte sui documenti ti indichiamo come arrivare a questo servizio.\n\nUn esempio dal report sul palazzo della nostra sede a Milano. Zona OMI C19, abitazioni civili in stato normale: tra 4.000 e 6.100 euro al metro quadro nel secondo semestre 2025. L'intervallo vale per tutta la zona e si riferisce di solito ai metri quadri lordi, muri compresi.\n\nPrima di fare un'offerta puoi mettere uno accanto all'altro il prezzo richiesto, l'intervallo della zona e i prezzi dichiarati per case di categoria e consistenza simili.\n\nSe il prezzo richiesto sta lontano dagli altri due, all'agenzia puoi chiedere su quali vendite recenti si basa. Nel report questa domanda c'è già, insieme alle altre da fare prima di comprare.\n\nIl prezzo dichiarato è quello scritto nell'atto. Il piano e lo stato della casa venduta non li racconta.\n\nIl report di esempio, da sfogliare o scaricare in PDF:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "Agenzia delle Entrate, scheda \"Consultazione valori immobiliari dichiarati\" (aggiornata al 19 giugno 2026); Agenzia Entrate, OMI, quotazioni del 2° semestre 2025."
+   ],
+   "immagine": "sito/2026-10-16-prezzi-dichiarati-rogiti.jpg",
+   "alt": "Mappa schematica di una zona con le case vendute segnate e la scheda di un atto di vendita: prezzo dichiarato, mese e anno, categoria e consistenza. Sotto, il titolo 'I prezzi scritti nei rogiti della zona sono su una mappa' e tre riquadri: prezzo richiesto, prezzi della zona, prezzi dichiarati.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "danno-medio-alluvioni-terremoti",
+   "data": "2026-10-19 16:00",
+   "rubrica": "Tema del report",
+   "testo": "Alluvioni e terremoti costano in media tra 20 e 25 euro l'anno di danni a una casa di 100 metri quadri nel palazzo della nostra sede, a Milano.\n\nNel report di Vicinalia questo numero ha un blocco tutto suo, \"Quanto costano in media alluvioni e terremoti\". Mettiamo insieme tutti i danni che l'edificio potrebbe subire e li pesiamo per quanto sono probabili. La maggior parte degli anni passa senza danni, e la cifra distribuisce su ogni anno anche gli eventi rari e pesanti.\n\nPer la casa di Milano il conto viene tutto dai terremoti. L'edificio è fuori dalle zone allagabili dei piani ufficiali, quindi per l'acqua la cifra è zero. Il terreno sotto è di media consistenza e amplifica le scosse.\n\nIl calcolo parte dal costo per ricostruire la casa: 164.000 euro per 100 metri quadri, con i prezzi Istat di luglio 2026. L'intervallo tra 20 e 25 euro va dagli edifici più solidi a quelli più fragili del comune.\n\nQuesta cifra ti serve quando valuti una polizza contro le catastrofi naturali. Puoi metterla accanto al premio che ti chiedono ogni anno.\n\nContiamo solo i danni all'edificio, senza mobili e persone. Restano fuori anche le frane, perché non esiste un modello aperto che dica quanto costano in media: per quelle il report ha un blocco a parte che dice se il terreno è in un'area a rischio.\n\nIl metodo è quello del modello europeo di rischio sismico ESRM20 e delle curve di danno del JRC, con la pericolosità ufficiale italiana di INGV e ISPRA.\n\nIl report di esempio, con il blocco completo:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "report di esempio Vicinalia, Via Pietro Custodi 3, Milano, blocco \"Quanto costano in media alluvioni e terremoti\" (modelli ESRM20 e JRC, INGV, ISPRA, Istat), letto il 18 ottobre 2026."
+   ],
+   "immagine": "sito/2026-10-19-danno-medio-alluvioni-terremoti.jpg",
+   "alt": "Scontrino 'Il conto di un anno' per una casa di 100 metri quadri in via Pietro Custodi 3 a Milano: alluvioni 0 euro, terremoti 20-25 euro, costo per ricostruirla 164.000 euro. Danno medio 20-25 euro l'anno, solo per l'edificio.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "spese-condominiali-rogito",
+   "data": "2026-10-20 15:00",
+   "rubrica": "Una parola o la domanda prima del rogito",
+   "testo": "Le spese condominiali che il venditore non ha pagato, il condominio può chiederle a te dopo il rogito.\n\nLo stabilisce l'articolo 63 delle disposizioni di attuazione del codice civile: chi subentra nei diritti di un condomino risponde in solido con lui dei contributi dell'anno in corso e di quello precedente. In solido significa che il condominio può chiedere l'intera somma a te oppure a chi ti ha venduto la casa.\n\nPer saperlo prima esiste un documento preciso. L'amministratore deve rilasciare al condomino che lo chiede un'attestazione sullo stato dei pagamenti e sulle liti in corso. Prima del rogito il condomino è ancora il venditore, quindi la richiesta parte da lui: tu puoi chiedergli di farla e di mostrarti la risposta.\n\nDopo il rogito serve un passaggio in più. Il venditore resta obbligato per i contributi maturati fino a quando all'amministratore arriva una copia autentica dell'atto.\n\nNel report di Vicinalia questa è una delle domande per l'amministratore, accanto a quelle sui lavori straordinari già approvati e sui verbali delle ultime assemblee. Nel report di esempio le domande sono 29, divise per chi può rispondere.\n\nIl report di esempio:\nhttps://lnkd.in/ewwc2Y2p\n\nRiferimenti normativi: R.D. 30 marzo 1942, n. 318, disposizioni di attuazione del codice civile, art. 63, commi 4 e 5; codice civile, art. 1130, n. 9, e art. 1292 (testi vigenti, consultati su Normattiva il 19 ottobre 2026).",
+   "fonti": [],
+   "immagine": "sito/2026-10-20-spese-condominiali-rogito.jpg",
+   "alt": "",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "bologna-zona-3",
+   "data": "2026-10-21 15:00",
+   "rubrica": "Comune della settimana",
+   "testo": "Bologna è in zona sismica 3. Tra i capoluoghi della parte emiliana della regione è anche quello dove lo scuotimento atteso del terreno è più alto.\n\nIl numero è 0,166 g, nel centro abitato. È l'accelerazione che ha il 10% di probabilità di essere superata in 50 anni, su roccia, secondo il modello di pericolosità dell'INGV. In sigla si chiama PGA.\n\nLa zona sismica vale per tutto il comune. La PGA cambia da un punto all'altro.\nQuando valuti una casa conviene guardarle entrambe.\n\nIn provincia di Bologna 43 comuni su 55 sono in zona 3 come il capoluogo, e 12 sono in zona 2.\n\nPer chi compra in città il dato conta soprattutto sugli edifici vecchi. Per un appartamento in un palazzo storico sotto i portici o in un condominio del dopoguerra chiedi l'anno del progetto e se ci sono stati interventi sulle strutture.\n\nSulla pagina trovi anche altri numeri. A fine 2023 i residenti erano 390.098, il 5,1% in più del 2011. Le superfici costruite coprono il 34,4% del territorio comunale, contro il 9% della provincia. Metà dei residenti vive in zone con un indice di vivibilità di 70 o più su 100.\n\nLa pagina di Bologna, con le fonti:\nhttps://lnkd.in/dDi_WcXQ",
+   "fonti": [
+    "pagina Vicinalia del comune di Bologna (classificazione sismica della Protezione Civile aggiornata a maggio 2025, pericolosità sismica MPS04 di INGV, Istat, ISPRA), letta il 20 ottobre 2026."
+   ],
+   "immagine": "sito/2026-10-21-bologna-zona-3.jpg",
+   "alt": "Bologna, il comune della settimana. A sinistra il numero 3 della zona sismica, a destra l'accelerazione attesa di 0,166 g nel centro abitato. Sotto una traccia di sismografo e una fila di portici. In provincia 43 comuni su 55 sono in zona 3 e 12 in zona 2.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "movimenti-del-suolo-satellite",
+   "data": "2026-10-22 16:00",
+   "rubrica": "Per chi lavora nel settore",
+   "testo": "Quanto si è abbassato il terreno sotto un palazzo negli ultimi anni si può leggere in millimetri all'anno, con misure prese da satellite.\n\nIl servizio si chiama European Ground Motion Service e fa parte di Copernicus, il programma europeo di osservazione della Terra. I satelliti Sentinel-1 seguono il movimento di tetti e strade con una precisione di 1-2 millimetri all'anno, e i dati sono aperti a tutti.\n\nNel report di Vicinalia il blocco \"Movimenti del suolo\" prende i punti di misura entro 250 metri dal lotto e ne calcola la velocità verticale mediana. Nell'esempio sul palazzo della nostra sede, a Milano, i punti sono 25. La mediana è -0,6 mm all'anno, cioè un abbassamento di poco più di mezzo millimetro, e il suolo risulta stabile nel periodo 2020-2024. Nel blocco c'è anche il grafico mese per mese dei 5 punti più vicini.\n\nSe segui una vendita, questo dato ti serve in due momenti.\nQuando prendi l'incarico sai già se la zona si muove, prima che te lo chieda chi compra. Quando un compratore nota una crepa sul muro puoi mostrargli una misura con fonte e data.\n\nLa misura descrive la tendenza della zona. Lo stato del singolo edificio lo accerta un tecnico con un sopralluogo, e nel report lo scriviamo accanto al dato.\n\nIl report di esempio, con il blocco completo:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "report di esempio Vicinalia, Via Pietro Custodi 3, Milano, blocco \"Movimenti del suolo\" (Copernicus, European Ground Motion Service, componente verticale 2020-2024), letto il 21 ottobre 2026."
+   ],
+   "immagine": "sito/2026-10-22-movimenti-del-suolo-satellite.jpg",
+   "alt": "Un satellite punta su quattro palazzi e misura i tetti. Accanto un righello in millimetri con il segno a meno 0,6: velocità verticale mediana 2020-2024 del palazzo di via Pietro Custodi 3 a Milano, suolo stabile. Sotto: 25 punti di misura entro 250 metri, precisione di 1-2 mm all'anno, 5 punti più vicini nel grafico mese per mese.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "omi-dieci-anni",
+   "data": "2026-10-23 14:00",
+   "rubrica": "Metodo, attualità o regola poco conosciuta",
+   "testo": "Nel 2016 le case in zona Tabacchi, Sarfatti e Crema, a Milano, avevano quotazioni ufficiali tra 2.500 e 3.500 euro al metro quadro. Oggi sono tra 4.400 e 6.400.\n\nIn ogni report di Vicinalia adesso trovi come sono cambiati i prezzi della zona negli ultimi dieci anni, semestre per semestre.\n\nAbbiamo caricato le quotazioni OMI dell'Agenzia delle Entrate dal 2016 a oggi, aggiornate al primo semestre 2026, l'ultimo pubblicato. Per la zona dell'indirizzo il report disegna la fascia tra prezzo minimo e massimo di ogni semestre, per le abitazioni nello stato di manutenzione più diffuso.\n\nI numeri in apertura vengono dal report sul palazzo della nostra sede, nella zona OMI C19, e valgono per le abitazioni civili in stato normale. Rispetto al primo semestre 2025 il minimo è salito del 12,8% e il massimo del 6,7%.\n\nSe stai comprando, vedi se il prezzo al metro quadro che ti chiedono sta dentro la fascia della zona e come si è mosso negli anni.\nSe vendi o segui un incarico, hai l'andamento della zona con fonte e data da mostrare quando si discute il prezzo.\n\nNello stesso blocco trovi anche quante case si sono vendute nel comune nell'ultimo anno: a Milano 25.565, il 3,3% in più dei dodici mesi prima. Accanto c'è il rendimento lordo da affitto della zona, calcolato con le quotazioni di affitto OMI.\n\nIl report di esempio, con la curva completa:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "report di esempio Vicinalia, blocco \"Prezzi al metro quadro della zona\" (Agenzia delle Entrate, quotazioni OMI dal 1° semestre 2016 al 1° semestre 2026 e compravendite di abitazioni), letto il 22 ottobre 2026."
+   ],
+   "immagine": "sito/2026-10-23-omi-dieci-anni.jpg",
+   "alt": "Grafico a fascia dei prezzi al metro quadro delle abitazioni civili in stato normale a Milano, zona Tabacchi, Sarfatti, Crema, dal 2016 al 2026, un punto ogni semestre. Nel primo semestre 2016 tra 2.500 e 3.500 euro, nel primo semestre 2026 tra 4.400 e 6.400 euro. Titolo: in ogni report, dieci anni di prezzi della zona.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "pannelli-solari-tetto",
+   "data": "2026-10-26 17:00",
+   "rubrica": "Tema del report",
+   "testo": "Sul tetto del palazzo della nostra sede, a Milano, entrerebbero circa 177 kW di pannelli solari. Il primo anno produrrebbero circa 195.500 kWh, e la spesa rientrerebbe in circa 13 anni.\n\nSono i numeri del blocco \"Sole e pannelli solari\" del report di Vicinalia. Partono dal disegno del tetto sulle mappe e dai dati sul sole di PVGIS, raccolti dal 2005 al 2023.\n\nIl tetto ha due falde, una verso ovest e una verso est, e la parte utile per i pannelli è di circa 1.067 metri quadri. Il report stima una spesa di circa 284.000 euro, un risparmio di 25.200 euro il primo anno e un guadagno netto di 65.400 euro in 20 anni, in soldi di oggi.\n\nNel blocco c'è anche un simulatore. Sposti la potenza dell'impianto e scegli come usi la casa, per esempio se ci stai anche di giorno: spesa, risparmio e anni per rientrare si ricalcolano subito.\n\nSe compri in un condominio, arrivi alla prima assemblea sui pannelli sapendo già di che cifre si parla.\nSe compri una casa indipendente, vedi quanto può produrre il tuo tetto prima ancora di chiamare un installatore per il preventivo.\n\nIl report di esempio, con il simulatore:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "report di esempio Vicinalia, Via Pietro Custodi 3, Milano, blocco \"Sole e pannelli solari\" (PVGIS-SARAH3 2005-2023, prezzi dell'energia ARERA del II trimestre 2026), letto il 25 ottobre 2026."
+   ],
+   "immagine": "sito/2026-10-26-pannelli-solari-tetto.jpg",
+   "alt": "Disegno di un tetto a due falde coperto di pannelli solari sotto il sole. Titolo: Quanto renderebbero i pannelli solari sul tetto del palazzo? Numeri: 177 kW di potenza, 195.500 kWh il primo anno, rientro della spesa in 13 anni, 65.400 euro di guadagno netto stimato in 20 anni.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "casa-affittata-rogito",
+   "data": "2026-10-27 16:00",
+   "rubrica": "Una parola o la domanda prima del rogito",
+   "testo": "Compri una casa dove abita un inquilino. Se il suo contratto di affitto ha una data certa precedente alla vendita, dopo il rogito devi rispettarlo anche tu.\n\nLo stabilisce l'articolo 1599, primo comma, del codice civile. Per un contratto firmato senza notaio la data diventa certa, di solito, dal giorno in cui il contratto è stato registrato (articolo 2704, primo comma).\n\nLo stesso articolo 1599 mette un limite ai contratti lunghi. Se la locazione non è trascritta nei registri immobiliari, la devi rispettare al massimo per nove anni dal suo inizio, anche se il contratto prevede una durata più lunga (articolo 1599, terzo comma).\n\nPrima del preliminare chiedi al venditore se la casa sarà libera al rogito. Se c'è un affitto, fatti mostrare il contratto e guarda la data di registrazione e la scadenza.\nSe il venditore si impegna a consegnarti la casa libera, fallo scrivere nel preliminare con una data precisa.\n\nNel report di Vicinalia è una delle domande da fare al venditore, accanto a quelle per amministratore di condominio, tecnico di fiducia, agenzia, notaio e Comune. Per ognuna trovi il motivo per cui farla e la puoi spuntare quando ricevi la risposta.\n\nLe domande nel report di esempio:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "codice civile, articolo 1599, primo e terzo comma, e articolo 2704, primo comma, testo vigente letto su Normattiva il 26 ottobre 2026; report di esempio Vicinalia, blocco \"Domande da fare prima di comprare\", letto il 26 ottobre 2026."
+   ],
+   "immagine": "sito/2026-10-27-casa-affittata-rogito.jpg",
+   "alt": "Linea del tempo su sfondo blu notte: affitto registrato, poi rogito, poi una fascia verde con la scritta Vale anche per chi compra che arriva alla scadenza del contratto. Titolo: Se l'affitto è registrato prima del rogito, chi compra deve rispettare il contratto fino alla scadenza. Riquadro: se il contratto non è trascritto, al massimo nove anni dal suo inizio.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "iglesias-prima-capoluoghi",
+   "data": "2026-10-28 16:00",
+   "rubrica": "Comune della settimana",
+   "testo": "Tra i 119 capoluoghi di provincia italiani, quello con l'indice di vivibilità di Vicinalia più alto è Iglesias, nel Sulcis Iglesiente: 85 su 100. Milano, sesta, ha 81.\n\nLe prime cinque posizioni sono tutte sarde. Dopo Iglesias vengono Nuoro con 84, Sassari con 83, Cagliari e Villacidro con 82.\n\nL'indice guarda quello che trovi fuori dal portone: servizi raggiungibili a piedi, trasporti, verde, rischi naturali, aria, rumore, stato degli edifici e velocità di internet. Per ogni città prendiamo il valore della zona dove abita la persona \"di mezzo\", cioè la mediana delle sezioni di censimento pesata sui residenti.\n\nA Iglesias metà dei residenti vive in zone con indice 85 o più, e il 71,7% in zone con vivibilità molto buona o ottima.\n\nSe stai valutando una casa, guarda l'indice della zona in cui si trova, più che quello della città. Sulla pagina di ogni comune c'è la mappa zona per zona, e per un indirizzo preciso il calcolo dell'indice è gratuito, senza registrarti.\n\nLa classifica dei capoluoghi:\nhttps://lnkd.in/dbKjvvCG\n\nLa pagina di Iglesias:\nhttps://lnkd.in/dFjEttat",
+   "fonti": [
+    "classifica dei capoluoghi e pagina del comune di Iglesias su Vicinalia (indice di vivibilità calcolato il 1 ottobre 2026; sezioni di censimento e residenti Istat), lette il 27 ottobre 2026."
+   ],
+   "immagine": "sito/2026-10-28-iglesias-prima-capoluoghi.jpg",
+   "alt": "Podio su sfondo verde chiaro: Iglesias primo con 85 su 100, Nuoro secondo con 84, Sassari terzo con 83. Sotto: Milano 81 su 100, sesto posto su 119 capoluoghi. Titolo: Il capoluogo con l'indice di vivibilità Vicinalia più alto è Iglesias.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "monitoraggio-portafoglio",
+   "data": "2026-10-29 17:00",
+   "rubrica": "Per chi lavora nel settore",
+   "testo": "Hai in carico una casa da sei mesi, esce una nuova mappa delle aree allagabili e il giudizio sulla casa cambia. Con il monitoraggio di Vicinalia ti arriva un'email, e ne parli tu per primo con chi vuole comprarla.\n\nIl monitoraggio lo accendi dallo storico dei report, immobile per immobile. Ricevi una sola email al giorno, e solo quando c'è qualcosa da sapere.\n\nTi scriviamo quando un giudizio del report cambia perché una fonte si è aggiornata, per esempio con una nuova mappa delle aree allagabili o un sito contaminato scoperto vicino. Il report si aggiorna con i dati di oggi, senza ripagarlo.\n\nTi scriviamo quando escono le nuove quotazioni OMI, due volte l'anno. Vedi i prezzi al metro quadro della zona prima e dopo, con la variazione.\n\nArriva un'email anche per i terremoti che possono fare danni: dalla magnitudo 4 entro 20 chilometri, dalla magnitudo 5 entro 50.\n\nSe tieni un incarico per mesi, arrivi agli appuntamenti con le informazioni già aggiornate, e quando si parla di prezzo hai sotto mano le quotazioni nuove della zona. Ogni immobile mostra quante novità ha avuto, così vedi subito quali schede guardare.\n\nCon il piano Pro segui 30 immobili, con Studio 200.\n\nLa pagina per chi lavora nel settore:\nhttps://lnkd.in/efh7gW_3",
+   "fonti": [
+    "pagina Professionisti di Vicinalia, sezione \"Il portafoglio sotto controllo\", letta il 28 ottobre 2026."
+   ],
+   "immagine": "sito/2026-10-29-monitoraggio-portafoglio.jpg",
+   "alt": "Casella di posta d'esempio con tre notifiche del monitoraggio di Vicinalia: allagamenti, il giudizio cambia per una nuova mappa delle aree allagabili; nuove quotazioni OMI della zona prima e dopo; terremoto entro 20 km da magnitudo 4. Titolo: Se cambia qualcosa intorno a una casa che hai in carico, ti arriva un'email. Sotto: 30 immobili seguiti con Pro, 200 con Studio.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "planimetria-catastale-rogito",
+   "data": "2026-10-30 15:00",
+   "rubrica": "Metodo, attualità o regola poco conosciuta",
+   "testo": "Nell'atto di vendita di una casa chi vende dichiara che i dati catastali e la planimetria depositata in catasto corrispondono allo stato reale. La legge richiede questa dichiarazione a pena di nullità.\n\nLa regola è nella legge 52/1985, articolo 29, comma 1-bis, e si applica dal 1° luglio 2010. Al posto della dichiarazione del venditore può esserci l'attestazione di un tecnico abilitato agli aggiornamenti catastali.\n\nUna veranda chiusa o una stanza in più che la planimetria non mostra vanno quindi aggiornate in catasto prima del rogito.\n\nPer questo conviene chiedere la planimetria al venditore presto, prima del preliminare. La può scaricare solo chi ha diritti sull'immobile, gratis online con SPID, CIE o CNS, oppure la può far chiedere a un tecnico o all'agenzia con una delega. Il tuo tecnico di fiducia poi la confronta con la casa.\n\nLa planimetria dice come la casa è registrata al catasto. Per sapere se i lavori fatti nel tempo sono stati autorizzati servono le pratiche edilizie conservate dal Comune, che si consultano con una richiesta di accesso agli atti.\n\nNel report di Vicinalia trovi il blocco \"Documenti ufficiali e come ottenerli\": per ogni documento abbiamo scritto chi lo può chiedere, quanto costa e dove si chiede, con foglio e particella del lotto già indicati.\n\nIl blocco nel report di esempio:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "legge 27 febbraio 1985, n. 52, articolo 29, comma 1-bis, testo vigente letto su Normattiva il 29 ottobre 2026; report di esempio Vicinalia, blocco \"Documenti ufficiali e come ottenerli\", letto il 29 ottobre 2026."
+   ],
+   "immagine": "sito/2026-10-30-planimetria-catastale-rogito.jpg",
+   "alt": "Due piante di un appartamento affiancate: In catasto, con un balcone aperto tratteggiato; La casa oggi, con il balcone chiuso a veranda evidenziato in ambra e la scritta da aggiornare in catasto prima del rogito. Titolo: Al rogito la planimetria catastale deve corrispondere alla casa. Riquadro: Legge 52/1985, art. 29, comma 1-bis, dal 1° luglio 2010, a pena di nullità.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "classe-energetica-edificio",
+   "data": "2026-11-02 17:00",
+   "rubrica": "Tema del report",
+   "testo": "Prima di visitare un appartamento puoi vedere le classi energetiche di tutto il palazzo. In quello della nostra sede, a Milano, risultano 27 attestati energetici di appartamenti e la classe più frequente è la D.\n\nLi abbiamo presi dai catasti energetici regionali, CENED+2 per la Lombardia. Ci finiscono gli attestati depositati dal 2015, quelli che si fanno quando un appartamento si vende, si affitta o si ristruttura.\n\nNel blocco \"Classe energetica dell'edificio\" del report di Vicinalia vedi come si dividono: nessuno in classe A, il 4% fra B e C, il 56% fra D ed E, il 41% fra F e G. Trovi anche il consumo stimato, con un valore centrale di 166 kWh per metro quadro all'anno, e la data dell'attestato più recente, il 10 marzo 2026.\n\nAccanto c'è il confronto con la zona. Nei 300 metri attorno gli attestati sono 750 e la classe più frequente è la F, quindi sui consumi questo palazzo sta meglio di quelli vicini.\n\nSe stai cercando casa, quando parli con il venditore o con il tuo tecnico di fiducia puoi chiedere subito del riscaldamento e dell'isolamento, e confrontare l'attestato dell'appartamento con quelli del palazzo.\n\nIl blocco nel report di esempio:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "report di esempio Vicinalia, Via Pietro Custodi 3, Milano, blocco \"Classe energetica dell'edificio\" (catasti energetici CENED+2 e SIPEE), letto l'1 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-02-classe-energetica-edificio.jpg",
+   "alt": "Facciata stilizzata di un palazzo con 27 finestre colorate, una per attestato energetico: una verde (classi B e C), 15 gialle (D ed E), 11 rosse (F e G). Titolo: Nel palazzo della nostra sede a Milano ci sono 27 attestati energetici. La classe più frequente è la D. A destra le percentuali per classe nel palazzo e nei 300 metri attorno. Riquadro: nei 300 metri attorno 750 attestati, la più frequente è la F.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "ftth-fibra-fino-a-casa",
+   "data": "2026-11-03 16:00",
+   "rubrica": "Una parola o la domanda prima del rogito",
+   "testo": "FTTH, dall'inglese Fiber To The Home, è la fibra fino a casa. All'indirizzo della nostra sede, a Milano, vuol dire una velocità attesa in download tra 300 e 2.500 Mbps.\n\nSe cerchi casa e ci lavori, nel report di Vicinalia vedi prima della visita che tipo di rete arriva all'indirizzo. Lo trovi nel blocco \"Internet veloce\": ti mostriamo la rete fissa migliore che gli operatori hanno dichiarato all'AGCOM entro 30 metri dall'indirizzo, con la sua velocità attesa.\n\nPer la nostra sede la fibra fino a casa la portano TIM Wholesale e Open Fiber. Il blocco guarda anche i dintorni divisi in riquadri di 20 metri: nei 100 metri attorno all'indirizzo la fibra fino a casa arriva in 33 riquadri su 36.\n\nNello stesso blocco vedi se all'indirizzo arrivano reti FWA: internet senza fili da un'antenna fissa sul tetto o sul balcone, un'alternativa per le zone dove la fibra non arriva.\n\nPer l'offerta al tuo numero civico ti basta chiedere agli operatori.\n\nIl blocco nel report di esempio:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "report di esempio Vicinalia, Via Pietro Custodi 3, Milano, blocco \"Internet veloce\" (Broadband Map AGCOM, dati aggiornati al 30 luglio 2026), letto il 2 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-03-ftth-fibra-fino-a-casa.jpg",
+   "alt": "Su sfondo verde petrolio la parola FTTH in grande, con sotto Fiber To The Home, fibra fino a casa, e la definizione: la linea in fibra ottica arriva fino all'abitazione. Un disegno mostra una linea arancione che corre sotto la strada ed entra in un palazzo fino a un appartamento. Riquadro: Via Pietro Custodi 3, Milano, FTTH con velocità attesa in download tra 300 e 2.500 Mbps, portata da due operatori.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "roma-casal-bruciato-zone",
+   "data": "2026-11-04 16:00",
+   "rubrica": "Comune della settimana",
+   "testo": "Nella nostra classifica delle zone di Roma, Casal Bruciato è terza per indice di vivibilità, con 80 su 100. Centro Storico, Prati e Trastevere hanno 78, Parioli 73.\n\nIn testa c'è il Celio con 84, poi l'Esquilino con 82. Le zone sono quelle urbanistiche in cui Roma Capitale divide il territorio per le sue statistiche: sono 155, e in classifica entrano le 139 con almeno 1.000 residenti.\n\nL'indice guarda quello che trovi attorno a casa: servizi a piedi, trasporti, verde, rischi naturali, aria, rumore, edifici e internet. Per ogni zona usiamo la mediana delle sezioni di censimento, pesata sui residenti.\n\nTra le prime dieci, la zona con più abitanti è Centocelle: 52.682 residenti, sesta con 78.\n\nSe cerchi casa a Roma, la classifica ti aiuta a mettere in lista anche zone a cui non avevi pensato. Poi guarda l'indirizzo, perché dentro la stessa zona le strade cambiano. Se scrivi un indirizzo, l'indice della sua zona è gratuito.\n\nLa classifica delle zone di Roma:\nhttps://lnkd.in/eYc-pAzy",
+   "fonti": [
+    "classifica delle zone urbanistiche di Roma su Vicinalia (indice calcolato l'1 ottobre 2026; zone urbanistiche di Roma Capitale; sezioni di censimento e residenti Istat, censimento 2021), letta il 3 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-04-roma-casal-bruciato-zone.jpg",
+   "alt": "Su sfondo rosso pompeiano una scala verticale dell'indice di vivibilità da 72 a 85 con le zone di Roma: Celio 84, Esquilino 82, Casal Bruciato 80 evidenziato in ocra (terza su 139 zone, 20.855 residenti), Centro Storico, Prati e Trastevere 78, Parioli 73. Titolo: A Roma, Casal Bruciato ha un indice di vivibilità più alto di Centro Storico, Prati e Trastevere.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "rendimento-lordo-affitto",
+   "data": "2026-11-05 17:00",
+   "rubrica": "Per chi lavora nel settore",
+   "testo": "Nella zona C19 di Milano, tra Tabacchi, Sarfatti e Crema, il rendimento lordo da affitto è tra il 2,7% e il 6,0% all'anno. Se segui un cliente che compra per mettere a reddito, nel report di Vicinalia lo trovi già calcolato.\n\nIl calcolo parte dalle quotazioni OMI del 1° semestre 2026 per le abitazioni civili in stato normale. In questa zona l'affitto è tra 14,5 e 21,9 euro al metro quadro al mese e la vendita tra 4.400 e 6.400 euro al metro quadro.\n\nMoltiplichiamo l'affitto mensile per 12 e lo dividiamo per il prezzo di vendita, sempre nella stessa zona, per lo stesso tipo di casa e lo stesso stato. Il valore più basso usa l'affitto minimo con il prezzo massimo, il più alto l'affitto massimo con il prezzo minimo.\n\nNello stesso blocco scrivi una superficie e il report ti dà prezzo e affitto della zona per quei metri quadri. Con 80 metri quadri la vendita è tra 352.000 e 512.000 euro, l'affitto tra 1.160 e 1.750 euro al mese.\n\nQuando il cliente ti chiede se un appartamento rende, arrivi all'appuntamento con l'ordine di grandezza della zona già pronto e con la fonte ufficiale da mostrargli. Tasse, spese e mesi senza inquilino li aggiungi al conto insieme a lui.\n\nIl blocco nel report di esempio:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "report di esempio Vicinalia, blocco \"Prezzi al metro quadro della zona\" (quotazioni OMI dell'Agenzia delle Entrate, 1° semestre 2026, zona C19 di Milano), letto il 4 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-05-rendimento-lordo-affitto.jpg",
+   "alt": "Foglio a righe azzurro. Titolo: Il rendimento lordo da affitto della zona, già calcolato nel report. Zona C19 di Milano, Tabacchi, Sarfatti, Crema: una barra va da 2,7% (affitto minimo, prezzo massimo) a 6,0% all'anno (affitto massimo, prezzo minimo). Riquadro con la formula affitto al metro quadro al mese per 12 diviso prezzo di vendita al metro quadro: 14,5 per 12 diviso 6.400 fa 2,7%, 21,9 per 12 diviso 4.400 fa 6,0%.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "autorizzazione-paesaggistica",
+   "data": "2026-11-06 15:00",
+   "rubrica": "Metodo, attualità o regola poco conosciuta",
+   "testo": "Se la casa che compri sta in un'area con vincolo di paesaggio, per i lavori che cambiano l'aspetto esterno della casa o dei luoghi ti serve prima l'autorizzazione paesaggistica. A lavori fatti, di regola, non la puoi più ottenere.\n\nLa regola è nel Codice dei beni culturali e del paesaggio, D.Lgs. 42/2004, articolo 146. Il comma 1 vieta le modifiche che recano pregiudizio ai valori del paesaggio protetti. Il comma 2 chiede di presentare il progetto all'amministrazione competente e di non avviare i lavori finché l'autorizzazione non arriva.\n\nIl comma 4 dice che l'autorizzazione è un atto autonomo e viene prima del permesso di costruire o degli altri titoli edilizi. Fuori dai casi dell'articolo 167, commi 4 e 5, non si rilascia in sanatoria dopo i lavori, nemmeno se sono stati fatti solo in parte. Una volta ottenuta vale cinque anni.\n\nSe compri pensando di rifare qualcosa all'esterno, ti conviene verificare prima del preliminare se l'area è vincolata. Così sai già quanto tempo prende la pratica prima di mettere in calendario i lavori.\n\nNel report di Vicinalia il blocco \"Vincoli di paesaggio sull'area\" ti dice se l'area dell'immobile rientra in un vincolo della carta nazionale SITAP e quali vincoli ci sono entro 500 metri, con la distanza. Nel report di esempio, a Milano, l'area non è vincolata e il vincolo più vicino è l'ambito tra Naviglio Grande e Pavese, a circa 90 metri.\n\nPer il singolo edificio la conferma la chiedi alla Soprintendenza, oppure al Comune insieme al certificato di destinazione urbanistica.\n\nIl blocco nel report di esempio:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "D.Lgs. 22 gennaio 2004, n. 42, articolo 146, commi 1, 2 e 4, testo vigente letto su Normattiva il 5 novembre 2026; report di esempio Vicinalia, blocco \"Vincoli di paesaggio sull'area\" (SITAP, artt. 136 e 142), letto il 5 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-06-autorizzazione-paesaggistica.jpg",
+   "alt": "Schema: progetto, autorizzazione paesaggistica, lavori. Una freccia barrata indica che in sanatoria dopo i lavori di regola l'autorizzazione non si ottiene. D.Lgs. 42/2004, art. 146, commi 2 e 4.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "rumore-binari",
+   "data": "2026-11-09 17:00",
+   "rubrica": "Tema del report",
+   "testo": "Entro 100 metri dai binari di una ferrovia esistente, la legge fissa il limite per il rumore dei treni a 70 decibel di giorno e 60 di notte, come livello medio misurato vicino alla facciata di casa. Prima di visitare un appartamento puoi sapere se sta dentro i 250 metri della fascia.\n\nLa regola è nel DPR 18 novembre 1998, n. 459. L'articolo 3 fissa attorno ai binari una fascia di 250 metri per lato, divisa in due: i primi 100 metri sono la fascia A, i 150 successivi la fascia B. L'articolo 5 stabilisce i limiti per il rumore dei treni: nella fascia A 70 decibel di giorno e 60 di notte, nella fascia B 65 e 55, misurati a un metro dalla facciata.\n\nNel blocco \"Rumore da strade, ferrovia e aeroporto\" del nostro report trovi la distanza dell'indirizzo dalle fonti di rumore più vicine, ognuna con il suo nome: binari, autostrada o superstrada, strada principale, stazione e aeroporto.\n\nNel report di esempio, a Milano, i binari più vicini sono quelli della Cintura sud, a 850 metri, quindi fuori dalla fascia. La strada principale più vicina è Viale Tibaldi, a 750 metri, e l'aeroporto di Linate è a 6,1 km.\n\nQuanto rumore arriva davvero in casa dipende da quanti treni passano e da quello che sta in mezzo, come barriere ed edifici. Se l'appartamento sta entro 250 metri dai binari, ti conviene tornare a vederlo in un giorno feriale, con le finestre aperte, nelle ore in cui passano più treni.\n\nIl blocco nel report di esempio:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "DPR 18 novembre 1998, n. 459, articolo 3, comma 1, lettera a, e articolo 5, comma 1, lettere b e c, e comma 2, testo vigente letto su Normattiva l'8 novembre 2026; report di esempio Vicinalia, blocco \"Rumore da strade, ferrovia e aeroporto\" (OpenStreetMap, orari ufficiali delle aziende di trasporto, carta europea dell'uso del suolo), letto l'8 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-09-rumore-binari.jpg",
+   "alt": "Schema su sfondo antracite: a sinistra i binari, poi la fascia A dei primi 100 metri con il limite di 70 decibel di giorno e 60 di notte, e la fascia B dei 150 metri successivi con 65 di giorno e 55 di notte. Più in là una casa a 850 metri, l'indirizzo del report di esempio. Titolo: Entro 100 metri dai binari, il limite per il rumore dei treni è 70 decibel di giorno. Riquadro: DPR 459/1998, articoli 3 e 5.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "attestato-energetico-rogito",
+   "data": "2026-11-10 16:00",
+   "rubrica": "Una parola o la domanda prima del rogito",
+   "testo": "Se nell'atto di vendita manca la clausola sull'attestato energetico o la sua copia allegata, la sanzione è tra 3.000 e 18.000 euro e la paghi anche tu, in parti uguali con il venditore. L'attestato ti va mostrato quando inizia la trattativa e consegnato quando finisce.\n\nLo dice il D.Lgs. 192/2005, articolo 6. Il comma 2 obbliga il proprietario a rendere disponibile l'attestato a chi vuole comprare all'avvio della trattativa e a consegnarlo alla fine. La classe la vedi già prima: per il comma 8 gli annunci di vendita riportano gli indici di prestazione energetica e la classe.\n\nIl comma 3 chiede che nell'atto ci sia una clausola in cui dichiari di aver ricevuto l'attestato e le informazioni sulla prestazione energetica, con una copia allegata al contratto. Se manca l'una o l'altra, venditore e acquirente rispondono della sanzione in solido.\n\nQuando hai l'attestato in mano, guarda la data. Il comma 5 gli dà una validità massima di dieci anni. Decade prima, il 31 dicembre dell'anno successivo, se un controllo di efficienza energetica dell'impianto termico è saltato alla sua scadenza. All'attestato vanno allegati i libretti d'impianto: chiedili e controlla le date dei controlli.\n\nNel blocco \"Classe energetica dell'edificio\" del nostro report vedi quanti attestati di appartamenti risultano all'indirizzo, la classe più frequente nel palazzo e quella nei 300 metri attorno. Così confronti la classe dell'attestato che ti mostra il venditore con quella più comune nel palazzo, prima del preliminare.\n\nIl blocco nel report di esempio:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "D.Lgs. 19 agosto 2005, n. 192, articolo 6, commi 2, 3, 5 e 8, testo vigente letto su Normattiva il 9 novembre 2026; report di esempio Vicinalia, blocco \"Classe energetica dell'edificio\" (catasti energetici regionali), letto il 9 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-10-attestato-energetico-rogito.jpg",
+   "alt": "Su sfondo ocra chiaro la domanda: Ti hanno mostrato l'attestato energetico quando è iniziata la trattativa? A sinistra un attestato di prestazione energetica con le classi da A4 a G, valido al massimo 10 anni. A destra tre tappe: annuncio con classe e indici, inizio trattativa con l'attestato reso disponibile, rogito con attestato consegnato, clausola nell'atto e copia allegata. Riquadro: tra 3.000 e 18.000 euro di sanzione se clausola o copia mancano, pagata in solido e in parti uguali da venditore e acquirente, D.Lgs. 192/2005, art. 6.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "torino-barriera-di-milano",
+   "data": "2026-11-11 16:00",
+   "rubrica": "Comune della settimana",
+   "testo": "Nella nostra classifica dei quartieri di Torino, Barriera di Milano è settima su 23 per indice di vivibilità, con 73 su 100. Crocetta ha 68, lo stesso punteggio di altri sette quartieri tra il 13° e il 20° posto, e nell'ordine della classifica è diciannovesima.\n\nIn testa c'è San Salvario con 78, poi il Centro con 77. Madonna di Campagna e Madonna del Pilone chiudono con 66. I quartieri sono i 23 che il Comune usa per contare i residenti.\n\nPer ogni quartiere abbiamo preso la mediana dell'indice delle sezioni di censimento, pesata sui residenti. L'indice mette insieme servizi a piedi, trasporti, verde, rischi naturali, aria, rumore, edifici e internet, dalle fonti ufficiali.\n\nSe cerchi casa a Torino, usa la classifica per aggiungere alla lista quartieri a cui non avevi pensato. Dentro lo stesso quartiere le zone cambiano anche molto, e gli otto quartieri a 68 la classifica non li distingue: lì decide la via. Per una casa precisa scrivi l'indirizzo su vicinalia.com: l'indice della zona di quell'indirizzo è gratuito.\n\nLa classifica dei quartieri di Torino:\nhttps://lnkd.in/dfHWvANu",
+   "fonti": [
+    "classifica dei quartieri di Torino su Vicinalia (indice calcolato il 30 settembre 2026; quartieri della Città di Torino, AperTO; sezioni di censimento e residenti Istat, censimento 2021), letta il 10 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-11-torino-barriera-di-milano.jpg",
+   "alt": "Su sfondo blu la classifica dei 23 quartieri di Torino per indice di vivibilità, con una barra per ciascuno. In testa San Salvario 78 e Centro 77. Barriera di Milano, settima con 73, è evidenziata in giallo. Crocetta, diciannovesima con 68 come altri sette quartieri tra il 13° e il 20° posto, è evidenziata in crema. In fondo Madonna di Campagna e Madonna del Pilone con 66. Titolo: Barriera di Milano è settima su 23 quartieri, con 73. Crocetta ha 68, come altri sette.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "piano-del-comune-lotto",
+   "data": "2026-11-12 17:00",
+   "rubrica": "Per chi lavora nel settore",
+   "testo": "Quando un cliente ti chiede se nella casa che sta guardando potrà ampliare o cambiare uso, il primo posto da guardare è il piano del Comune. Nel nostro report lo trovi già letto sul lotto dell'immobile.\n\nIl blocco \"Cosa prevede il piano del Comune\" parte dai mosaici dei piani comunali pubblicati da Regioni e Province. Sullo stesso lotto mettiamo insieme la zona del piano, se è centro storico, la sensibilità del paesaggio, la fattibilità geologica e le fasce di rispetto, con i link alle schede del Comune.\n\nNel report di esempio, a Milano, il lotto è tutto in un'area di città già costruita a destinazione residenziale, il tessuto urbano consolidato, ed è nel centro storico. La sensibilità del paesaggio è molto elevata, classe 5 di 5, e il report segnala che per i lavori esterni serve l'esame paesistico. La fattibilità geologica è in classe 2 di 4, con modeste limitazioni, e sul lotto non ci sono fasce di rispetto.\n\nCosì arrivi all'appuntamento sapendo già se conviene coinvolgere subito un tecnico, e il cliente sa prima del preliminare se la casa è in centro storico, in un paesaggio sensibile o dentro una fascia di rispetto. Altezze, volumi, distanze e usi ammessi stanno nelle norme del piano. Il documento che fa fede è il certificato di destinazione urbanistica, che si chiede al Comune anche per una casa quando si vuole ampliare o cambiare uso.\n\nIl blocco nel report di esempio:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "report di esempio Vicinalia, blocco \"Cosa prevede il piano del Comune\" (mosaico dei piani comunali; PGT di Milano pubblicato il 5 febbraio 2020), letto l'11 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-12-piano-del-comune-lotto.jpg",
+   "alt": "Cinque fogli sovrapposti su un lotto, uno per ogni informazione del piano del Comune nel report di esempio a Milano: zona del piano città già costruita residenziale, centro storico sì, sensibilità del paesaggio classe 5 di 5, fattibilità geologica classe 2 di 4, fasce di rispetto nessuna sul lotto.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "radon-livello-di-riferimento",
+   "data": "2026-11-13 15:00",
+   "rubrica": "Metodo, attualità o regola poco conosciuta",
+   "testo": "Per il radon in casa la legge fissa un livello di riferimento: 300 becquerel per metro cubo d'aria, come media dell'anno. Per le case costruite dopo il 31 dicembre 2024 il livello è 200.\n\nLo stabilisce il D.Lgs. 101/2020 all'articolo 12, comma 1. Il radon è un gas naturale radioattivo che sale dal terreno e si accumula nei locali chiusi, soprattutto ai piani terra e interrati.\n\nLa quantità di radon cambia molto da un edificio all'altro. Per sapere quanto ce n'è nella casa che stai guardando devi misurarlo, con rilevatori lasciati nei locali per un anno.\n\nL'articolo 11, commi 1 e 2, chiede alle Regioni e alle Province autonome di individuare le aree prioritarie, quelle dove si stima che il livello venga superato in molti edifici, e di pubblicarne l'elenco in Gazzetta Ufficiale. Al 22 luglio 2026 lo hanno fatto nove Regioni e le Province di Trento e Bolzano.\n\nNel nostro report, per ogni indirizzo, trovi se il comune è in area prioritaria, con l'ente e l'atto che l'ha stabilito. Accanto ci sono la stima di ISPRA su quanto radon esce dal terreno del comune e la parte del territorio con rocce ad alta radioattività naturale. Per la casa di Milano del report di esempio il comune non è in area prioritaria (Regione Lombardia, Gazzetta Ufficiale n. 211 del 9 settembre 2023) e quelle rocce sono lo 0% del territorio.\n\nSe stai comprando un piano terra o una casa con locali interrati in un comune in area prioritaria, chiedi al venditore se ha mai fatto la misura. Se non l'ha fatta, puoi farla tu durante il primo anno nella casa nuova.\n\nDa dove vengono i dati sul radon:\nvicinalia.com/fonti/radon",
+   "fonti": [
+    "D.Lgs. 31 luglio 2020, n. 101, articoli 11 e 12, letti su Normattiva il 12 novembre 2026; Vicinalia, pagina \"Radon\" e report di esempio, letti il 12 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-13-radon-livello-di-riferimento.jpg",
+   "alt": "Sezione di una casa con il radon che sale dal terreno e si concentra nell'interrato e al piano terra. Accanto una scala con due livelli di riferimento in becquerel per metro cubo d'aria, media dell'anno: 300 per le case esistenti, 200 per le case costruite dopo il 31/12/2024. D.Lgs. 101/2020, art. 12, comma 1.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "caldo-d-estate",
+   "data": "2026-11-16 17:00",
+   "rubrica": "Tema del report",
+   "testo": "Nelle giornate di sole dell'estate 2026 la superficie attorno alla casa del nostro report di esempio, a Milano, arrivava a 39,0 °C. È più calda dell'81% della zona nei 12 chilometri attorno.\n\nIl dato viene da Sentinel-3, il satellite europeo del programma Copernicus. Misura quanto scotta la superficie vista dall'alto, nei passaggi di giorno dei mesi estivi, senza le giornate coperte. In una giornata d'agosto con 33 gradi d'aria all'ombra l'asfalto arriva a una cinquantina di gradi e un prato a una trentina.\n\nNel blocco \"Il caldo d'estate\" del report trovi il valore dell'indirizzo e la mappa dei 12 chilometri attorno. Per la casa di Milano la zona sta fra 35,3 °C nel punto più fresco e 39,2 °C nel più caldo, ed entro 500 metri il 90% del suolo è coperto da edifici, strade e piazzali.\n\nOgni misura copre un chilometro di lato, quindi descrive il quartiere. Se stai scegliendo fra due zone, ti dice quale d'estate si scalda di più. Dove ci sono alberi, acqua e terra libera la superficie resta più fresca e di notte restituisce meno calore.\n\nQuanto ti costerà rinfrescare la casa dipende poi dall'edificio: esposizione e impianti li guardi durante la visita.\n\nIl blocco nel report di esempio:\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "report di esempio Vicinalia, blocco \"Il caldo d'estate\" (Copernicus Sentinel-3, temperatura della superficie terrestre, giugno, luglio e agosto 2026), letto il 15 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-16-caldo-d-estate.jpg",
+   "alt": "Su sfondo crema il titolo Quanto scotta d'estate la superficie attorno a casa e il numero grande 39,0 °C: estate 2026, attorno alla casa del report di esempio a Milano, più calda dell'81% della zona nei 12 km attorno. Sotto una barra di colore dal giallo al rosso tra 35,3 °C, il punto più fresco, e 39,2 °C, il più caldo, con il segno qui vicino all'estremo caldo. Due riquadri: 90% del suolo coperto entro 500 metri; circa 50 °C l'asfalto in una giornata d'agosto con 33 gradi all'ombra.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "zona-omi",
+   "data": "2026-11-17 16:00",
+   "rubrica": "Una parola o la domanda prima del rogito",
+   "testo": "A Milano, nella zona OMI C19 (Tabacchi, Sarfatti, Crema), nel primo semestre 2026 le abitazioni civili in stato normale valgono tra 4.400 e 6.400 euro al metro quadro. È la zona della casa del nostro report di esempio. La C dice che la zona è semicentrale, il 19 è un numero d'ordine.\n\nLe zone OMI sono quelle in cui l'Osservatorio del Mercato Immobiliare dell'Agenzia delle Entrate divide ogni comune per pubblicare i prezzi al metro quadro. Le lettere sono cinque in tutta Italia: B centrale, C semicentrale, D periferica, E suburbana, R extraurbana. Il numero distingue le zone della stessa fascia e non fa classifica, quindi B1 non vale per forza più di B2. Milano oggi ha 43 zone.\n\nPer confrontare due zone guarda gli intervalli di prezzo.\n\nSe segui i prezzi di una zona negli anni, tieni conto che nel 2024 l'Agenzia ha ridisegnato le zone di circa 900 comuni. Una D1 di dieci anni fa può non essere la D1 di oggi.\n\nNel report trovi la zona dell'indirizzo in cima al blocco dei prezzi, con fascia e descrizione.\n\nLe sigle delle zone OMI, spiegate:\nhttps://lnkd.in/e7MCbv6h",
+   "fonti": [
+    "Vicinalia, guida \"Le sigle delle zone OMI\" (manuale dell'Osservatorio del Mercato Immobiliare, edizione del 20 marzo 2025) e report di esempio, blocco \"Prezzi al metro quadro della zona\" (OMI, primo semestre 2026), letti il 16 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-17-zona-omi.jpg",
+   "alt": "Titolo: Zona OMI, cosa dicono la lettera e il numero. La sigla C19 scritta in grande: C la fascia, semicentrale, attorno al centro; 19 il numero d'ordine, non una classifica. Sotto uno schema a cerchi concentrici di un comune: B centrale al centro, poi C semicentrale, D periferica, E suburbana staccata dall'abitato e R extraurbana fino al confine. Le stesse cinque lettere in tutta Italia. In basso: report di esempio, Milano, zona C19 Tabacchi Sarfatti Crema, tra 4.400 e 6.400 euro al metro quadro, OMI primo semestre 2026.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "latina-come-milano",
+   "data": "2026-11-18 16:00",
+   "rubrica": "Comune della settimana",
+   "testo": "Latina ha lo stesso indice di vivibilità di Milano: 81 su 100. Nella nostra classifica dei 119 capoluoghi di provincia sono seste a pari merito, insieme a Caltanissetta. Roma è 59ª con 70.\n\nLatina è nata nel 1932, con il nome di Littoria, durante la bonifica delle paludi pontine. Oggi ha 127.859 residenti, l'8,5% in più rispetto al censimento 2011.\n\nPer ogni capoluogo prendiamo il valore della zona dove abita la persona di mezzo. A Latina metà dei residenti vive in zone con indice 81 o più, e il 58,3% in zone con vivibilità molto buona.\n\nSe compri casa a Latina, tieni presente che la città sta in una pianura bonificata, tra canali e costa. Il pericolo di allagamento cambia da una strada all'altra, quindi controllalo sull'indirizzo preciso prima della proposta. Su vicinalia.com l'indice della zona di un indirizzo è gratuito, senza registrarti.\n\nLa classifica dei capoluoghi:\nhttps://lnkd.in/dbKjvvCG\n\n#Latina #casa {hashtag|#|vivibilità}",
+   "fonti": [
+    "classifica dei capoluoghi su Vicinalia (calcolo del 1 ottobre 2026; sezioni di censimento e residenti Istat, censimento 2021) e pagina del comune di Latina (Istat, residenti a fine 2023), lette il 17 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-18-latina-come-milano.jpg",
+   "alt": "Latina e Milano con lo stesso indice di vivibilità, 81, seste a pari merito su 119 capoluoghi; Roma 70. Barra dei residenti di Latina per vivibilità della zona: 15,4% discreta, 25,1% buona, 58,3% molto buona, 1,1% ottima.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "qui-si-allaga",
+   "data": "2026-11-19 17:00",
+   "rubrica": "Per chi lavora nel settore",
+   "testo": "\"Qui si allaga?\" è la domanda che ti mette più in difficoltà, perché la risposta onesta dipende da mappe che pochi sanno leggere. Chi compra oggi arriva alla prima visita dopo aver cercato l'indirizzo su internet, e se la casa è in un'area allagabile spesso lo sa già.\n\nLa mappa nazionale di ISPRA divide le aree allagabili in tre classi. In area P3 l'acqua arriva in media una volta ogni 20-50 anni, in P2 una volta ogni 100-200 anni, in P1 servono eventi rari o estremi. Le aree stanno una dentro l'altra, quindi una casa solo in P1 è fuori dalle due più esposte.\n\nLa classe misura quanto è probabile che l'acqua arrivi in quel punto del terreno. Nello stesso palazzo in area P3, l'appartamento al terzo piano e la taverna sotto il livello della strada hanno la stessa classe e danni attesi molto diversi. Molti quartieri di pianura e parecchi centri storici sono in area P2: per chi compra cambiano le domande da fare prima della proposta.\n\nConviene arrivare alla visita con le risposte già in mano: chiedi al venditore se l'appartamento, la cantina o il box si sono mai allagati e come sono stati riparati i danni. Chiedi all'amministratore se il condominio ha avuto sinistri per l'acqua, se è assicurato e se la copertura comprende alluvioni e allagamenti.\n\nNel report trovi la classe del lotto catastale, quanta parte del lotto è coinvolta e le aree allagabili nei 100 metri attorno, con fonte e data, in un PDF da allegare alla scheda dell'immobile. Per la verifica ufficiale fanno fede il piano dell'Autorità di bacino distrettuale e l'ufficio tecnico del Comune.\n\nCome leggere le aree allagabili:\nhttps://lnkd.in/gbt8DZ39",
+   "fonti": [
+    "Vicinalia, \"Come sapere se una casa è in zona alluvionale\" e \"Il report di zona per le agenzie immobiliari\" (ISPRA, Mosaicatura delle aree a pericolosità idraulica v. 5.0, 2020, piattaforma IdroGEO, CC BY-SA 4.0), lette il 18 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-19-qui-si-allaga.jpg",
+   "alt": "Qui si allaga? Tre classi della mappa nazionale annidate: P1 eventi rari o estremi, P2 in media una volta ogni 100-200 anni, P3 in media una volta ogni 20-50 anni. A destra un palazzo in sezione con il terzo piano sopra la strada e la taverna sotto la strada: stessa classe P3, danni attesi molto diversi.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "ore-di-riscaldamento",
+   "data": "2026-11-20 15:00",
+   "rubrica": "Metodo, attualità o regola poco conosciuta",
+   "testo": "Da domenica 15 novembre nei comuni in zona climatica C il riscaldamento può restare acceso fino a 10 ore al giorno. A Milano, in zona E, si può accendere dal 15 ottobre, fino a 14 ore al giorno.\n\nPeriodo e ore per ogni zona li fissa il D.P.R. 74/2013, all'art. 4, comma 2. L'accensione sta tra le 5 e le 23 (comma 4) e in zona F non ci sono limiti. Durante il funzionamento la temperatura media di una casa non deve superare 20 °C, con 2 °C di tolleranza (art. 3, comma 1).\n\nLa zona dipende dai gradi giorno del comune, nell'Allegato A del D.P.R. 412/1993. Milano ne ha 2.404, Latina 1.220 e sta in zona C. Nelle nostre pagine dei comuni trovi zona, gradi giorno, periodo di accensione e ore massime.\n\nSe visiti un appartamento con riscaldamento centralizzato, cerca la tabella che proprietario o amministratore devono esporre presso l'impianto (art. 4, comma 7). Riporta il periodo di esercizio, l'orario di accensione scelto, il responsabile e il codice dell'impianto nel catasto degli impianti termici della Regione o della Provincia autonoma. Così sai in quali fasce il condominio scalda le case, prima di firmare.\n\nCon un impianto autonomo dotato di programmatore giornaliero su due livelli di temperatura e di spegnimento, il limite di ore al giorno non si applica (art. 4, comma 6, lettera g). Il periodo resta quello della zona.\n\nZona climatica e gradi giorno del tuo comune:\nvicinalia.com/comuni",
+   "fonti": [
+    "D.P.R. 16 aprile 2013, n. 74, artt. 3 e 4, testo letto su Normattiva il 19 novembre 2026; zone climatiche e gradi giorno dalle pagine dei comuni di Milano e Latina su Vicinalia (D.P.R. 412/1993, Allegato A)."
+   ],
+   "immagine": "sito/2026-11-20-ore-di-riscaldamento.jpg",
+   "alt": "Quando e per quante ore si può accendere il riscaldamento: barre per zona climatica sui mesi. A 6 ore dal 1 dicembre al 15 marzo, B 8 ore dal 1 dicembre al 31 marzo, C 10 ore dal 15 novembre al 31 marzo, D 12 ore dal 1 novembre al 15 aprile, E 14 ore dal 15 ottobre al 15 aprile. Zona F nessun limite, accensione tra le 5 e le 23, temperatura media 20 gradi con 2 di tolleranza.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "eta-degli-edifici",
+   "data": "2026-11-23 17:00",
+   "rubrica": "Tema del report",
+   "testo": "Nella zona di Milano del nostro report di esempio l'88% degli edifici residenziali è stato costruito prima del 1971, la metà tra il 1961 e il 1970, secondo il censimento Istat 2011.\n\nSe compri in un palazzo di quegli anni, all'amministratore di condominio chiedi se nell'edificio ci sono o c'erano materiali con amianto, come coperture in eternit, canne fumarie, serbatoi o pavimenti in vinile, e se sono stati controllati o rimossi. La legge 257 del 1992 vieta la produzione e il commercio dell'amianto e dei prodotti che lo contengono (art. 1, comma 2).\n\nSempre all'amministratore chiedi in che stato sono facciata, tetto, balconi e parti comuni, e se sono previsti lavori di manutenzione straordinaria. Nel 2011, nella stessa zona, un edificio su quattro era in stato mediocre o pessimo.\n\nAl tecnico di fiducia che scegli tu chiedi se gli impianti elettrico, del gas e dell'acqua sono originali o rifatti, e in che stato sono.\n\nL'anno di costruzione del palazzo che ti interessa lo trovi nei suoi documenti.\n\nNel report trovi queste e altre domande, 29 in tutto, nella lista «Domande da fare prima di comprare», divise per chi può rispondere.\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "report di esempio Vicinalia, blocco \"Età degli edifici della zona\" (censimento Istat 2011, sezione di censimento) e sezione \"Domande da fare prima di comprare\", letti il 22 novembre 2026. Legge 27 marzo 1992, n. 257, art. 1, comma 2, testo vigente letto su Normattiva il 22 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-23-eta-degli-edifici.jpg",
+   "alt": "Sedici palazzi stilizzati di una zona di Milano: 6 costruiti prima del 1961, 8 tra il 1961 e il 1970, 2 dopo il 1990. Sotto, le domande da preparare: all'amministratore su amianto e stato di facciata, tetto, balconi e parti comuni; al tecnico sugli impianti originali o rifatti. In fondo: 29 domande nel report da fare prima di comprare.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "preliminare-trascritto",
+   "data": "2026-11-24 16:00",
+   "rubrica": "Una parola o la domanda prima del rogito",
+   "testo": "Stai per firmare il preliminare. Se viene trascritto nei registri immobiliari, il tuo rogito, una volta trascritto, prevale su un'ipoteca o su una vendita a un altro registrate contro il venditore dopo la trascrizione del preliminare.\n\nLo stabilisce l'articolo 2645-bis del codice civile, al comma 2.\n\nPer la trascrizione il comma 1 richiede che il preliminare risulti da atto pubblico o da scrittura privata con firma autenticata o accertata dal giudice. Per questo la domanda va fatta al notaio, prima di firmare il preliminare.\n\nGli effetti della trascrizione del preliminare cessano, e si considerano mai prodotti, se entro un anno dalla data fissata per il rogito, e in ogni caso entro tre anni dalla trascrizione del preliminare, non viene trascritto il rogito o la domanda giudiziale per ottenerlo (comma 3).\n\nNel nostro report la domanda è già scritta, nella lista per il notaio: «Il contratto preliminare si può fare dal notaio e rendere pubblico nei registri (trascrizione, o annotazione nel libro fondiario nei comuni tavolari)? Come viene tutelata la caparra?»\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "codice civile, articolo 2645-bis, commi 1, 2 e 3, testo vigente letto su Normattiva il 23 novembre 2026. Report di esempio Vicinalia, sezione \"Domande da fare prima di comprare\", letta il 23 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-24-preliminare-trascritto.jpg",
+   "alt": "Titolo: Il preliminare si può trascrivere nei registri immobiliari? Una tabella in tre righe: 1, trascrivi il preliminare; 2, ipoteca o vendita a un altro registrate dopo la trascrizione del tuo preliminare, timbro passa dopo; 3, trascrivi il rogito, che prevale sulla riga 2. Sotto, il comma 2 dell'articolo 2645-bis del codice civile e i due termini: 1 anno dalla data fissata per il rogito, 3 anni dalla trascrizione del preliminare.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "matera-sassi",
+   "data": "2026-11-25 16:00",
+   "rubrica": "Comune della settimana",
+   "testo": "Negli anni Cinquanta i rioni dei Sassi di Matera furono svuotati e gli abitanti trasferiti nei quartieri nuovi. Da allora molte di quelle case scavate nella roccia sono state recuperate. I Sassi sono Patrimonio dell'umanità UNESCO dal 1993.\n\nSe guardi una casa nei Sassi o nel centro antico, metti in conto i vincoli di tutela di un sito protetto, oltre alle normali verifiche.\n\nPer la Protezione Civile Matera è in zona sismica 2, una zona dove possono verificarsi terremoti forti. Per una casa scavata nella roccia o in muratura antica fatti documentare lo stato delle strutture e chiedi se ha avuto interventi di miglioramento sismico.\n\nLa pagina del comune:\nhttps://lnkd.in/ey9rT86S",
+   "fonti": [
+    "pagina del comune di Matera su Vicinalia (Protezione Civile, classificazione sismica aggiornata a maggio 2025) letta il 24 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-25-matera-sassi.jpg",
+   "alt": "Illustrazione di case scavate nella roccia a terrazze, con porte ad arco. Titolo: Comprare casa nei Sassi di Matera. Sottotitolo: case scavate nella roccia, svuotate negli anni Cinquanta e poi recuperate. In basso due dati: Zona 2 per la Protezione Civile, fatti documentare lo stato delle strutture; 1993, Sassi patrimonio dell'umanità UNESCO, metti in conto i vincoli di tutela.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "licenze-dati-relazione",
+   "data": "2026-11-26 17:00",
+   "rubrica": "Per chi lavora nel settore",
+   "testo": "Se nella relazione di stima scrivi la classe di pericolosità idraulica di un indirizzo presa dalla mappa ISPRA, quella riga porta con sé una licenza.\n\nLa pericolosità idraulica 2020 e l'inventario delle frane IFFI di ISPRA sono in CC BY-SA 4.0. Quello che ne deriva, anche la sola classe di un indirizzo, porta la stessa licenza: lo puoi riprendere nei tuoi documenti citando la fonte e mantenendo la licenza. La mosaicatura delle frane PAI è in CC BY 4.0 e chiede solo l'attribuzione.\n\nNei nostri report ogni tema riporta il dataset ufficiale, l'ente che lo pubblica, la licenza e la data di aggiornamento. I blocchi che usano dati in CC BY-SA dichiarano la licenza, e fonti e licenze sono stampate in fondo al PDF, pronte da citare. Il dato sul territorio entra nella relazione senza rifare la ricerca delle fonti.\n\nLa pagina per periti e geometri:\nhttps://lnkd.in/ehg2F6nJ",
+   "fonti": [
+    "Vicinalia, \"I dati di zona per la relazione, con fonti e date\" e \"Report di zona per agenzie immobiliari, tecnici e notai\", lette il 25 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-26-licenze-dati-relazione.jpg",
+   "alt": "Titolo: Anche una classe di pericolosità ha una licenza. Un foglio di relazione di stima d'esempio con la riga 'Pericolosità idraulica del lotto: classe P2' evidenziata e una nota: ISPRA, pericolosità idraulica 2020, licenza CC BY-SA 4.0, ripreso citando la fonte e con la stessa licenza. Sotto due riquadri: CC BY-SA 4.0 per pericolosità idraulica e frane IFFI, cita la fonte e mantieni la stessa licenza; CC BY 4.0 per frane PAI, basta citare la fonte.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "campo-lavorato-o-fermo",
+   "data": "2026-11-27 15:00",
+   "rubrica": "Metodo, attualità o regola poco conosciuta",
+   "testo": "Se stai guardando un terreno agricolo, prima di andare a vederlo puoi sapere dal satellite se viene coltivato o se è fermo. Ad agosto un prato appena falciato e un campo abbandonato si somigliano molto: la differenza la fa il verde mese per mese durante l'anno.\n\nNel report su un terreno usiamo Sentinel-2, del programma europeo Copernicus, che passa sull'Italia ogni cinque giorni. Misura il verde confrontando la luce rossa e quella infrarossa, in quadrati di 10 metri di lato, e noi teniamo un valore per ogni mese.\n\nSu un campo lavorato il verde cresce e cala con il raccolto, con una stagione netta; su un terreno fermo la curva resta quasi piatta tutto l'anno, come nell'immagine.\n\nPer trovare il terreno bastano foglio e particella, oppure le coordinate: su Google Maps tieni premuto sul campo e compaiono due numeri, per esempio 44.2221, 12.0411.\n\nPer sapere cosa puoi costruirci, la prima cosa da chiedere al Comune è il certificato di destinazione urbanistica, ed è anche la prima domanda della guida all'acquisto nel report.\n\nLa lettura vale per particelle sopra i 2.000 metri quadri e usa solo i mesi in cui il campo si vede per almeno il 60%.",
+   "fonti": [
+    "Vicinalia, pagine \"Terreni\" e \"Vegetazione e terreni\" tra le fonti, lette il 26 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-27-campo-lavorato-o-fermo.jpg",
+   "alt": "Due grafici su fondo scuro. Sopra, un campo lavorato: la curva del verde sale fino a maggio e giugno e poi cala. Sotto, un terreno fermo: la curva resta quasi piatta tutto l'anno. Andamento indicativo, verde da Sentinel-2.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "industria-vicino",
+   "data": "2026-11-30 17:00",
+   "rubrica": "Tema del report",
+   "testo": "Prima di visitare una casa puoi sapere se entro 3 chilometri c'è una centrale, una discarica, un inceneritore o un allevamento intensivo, con il nome dell'impianto e la distanza.\n\nNel report il blocco «Industria vicino a casa» conta i grandi impianti industriali entro 1 e 3 chilometri dall'indirizzo e per i più vicini dice il nome, cosa fanno e a che distanza sono. Sono quelli del registro europeo degli impianti industriali.\n\nNella zona di Milano del nostro report di esempio entro un chilometro non ce n'è nessuno. Il più vicino produce energia elettrica o calore ed è a 2,1 km.\n\nQuanto inquina e quanto fa rumore un impianto lo misura l'ARPA della tua regione: è lì che trovi i dati. Se l'impianto è vicino, al venditore chiedi di poter visitare la casa in orari diversi, per esempio la sera o nel fine settimana, per sentire rumori e vedere luce e traffico: è una delle domande della lista del report.\n\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "report di esempio Vicinalia, blocco \"Industria vicino a casa\" (Agenzia europea dell'ambiente, registro degli impianti industriali, edizione 2025 con dati 2024) e sezione \"Domande da fare prima di comprare\", letti il 29 novembre 2026."
+   ],
+   "immagine": "sito/2026-11-30-industria-vicino.jpg",
+   "alt": "Titolo: I grandi impianti industriali attorno alla casa che vuoi comprare. Esempio di una zona di Milano: una casa al centro di due cerchi, entro 1 km 0 impianti, entro 3 km 1 impianto, il più vicino a 2,1 km. Sotto, i tipi di impianto del registro europeo: centrali, raffinerie, acciaierie, cementifici, industria chimica, cartiere, discariche, inceneritori, depuratori, allevamenti intensivi. Quanto inquina e quanto fa rumore un impianto lo misura l'ARPA della tua regione.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "subalterno",
+   "data": "2026-12-01 16:00",
+   "rubrica": "Una parola o la domanda prima del rogito",
+   "testo": "Dal 1° gennaio 2025 puoi scaricare gratis la visura catastale di un appartamento dal sito dell'Agenzia delle Entrate con SPID, CIE o CNS, anche se la casa non è tua. Oltre a comune, foglio e particella serve il subalterno.\n\nIl subalterno è il numero che al catasto distingue un appartamento dagli altri dello stesso palazzo, che stanno tutti sulla stessa particella. La visura riporta categoria, classe, consistenza e rendita catastale.\n\nIl subalterno chiedilo al venditore.\n\nNel report di Vicinalia trovi comune, foglio e particella del lotto già indicati nel blocco «Documenti ufficiali e come ottenerli». Tra le domande da fare al venditore abbiamo messo anche questa: «Si possono avere la visura e la planimetria catastale aggiornate dell'appartamento, con subalterno, categoria e rendita?»\n\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "report di esempio Vicinalia, blocco \"Documenti ufficiali e come ottenerli\" (costi e condizioni verificati il 14 settembre 2026) e sezione \"Domande da fare prima di comprare\", letti il 30 novembre 2026."
+   ],
+   "immagine": "sito/2026-12-01-subalterno.jpg",
+   "alt": "Una parola: Subalterno, il numero che al catasto distingue un appartamento dagli altri dello stesso palazzo. Disegno di un palazzo con dodici appartamenti, uno evidenziato in giallo con la scritta sub. Accanto: foglio e particella, il palazzo e il suo lotto, uguali per tutti gli appartamenti; subalterno, il tuo appartamento, chiedilo al venditore. Sotto: visura catastale gratis online dal 1° gennaio 2025, con comune, foglio, particella e subalterno, sul sito dell'Agenzia delle Entrate con SPID, CIE o CNS, anche per un immobile che non è tuo.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "genova-frane",
+   "data": "2026-12-02 16:00",
+   "rubrica": "Comune della settimana",
+   "testo": "A Genova il pericolo di frana di una casa dipende dalla pendenza del terreno, dalla vicinanza a un torrente e dall'esposizione del versante, e due indirizzi vicini possono avere un pericolo diverso.\n\nNel report controlliamo se il lotto o i 100 metri attorno sono in una zona a rischio frane del piano di bacino, dove P4 è il livello più alto e P1 il più basso, e quante frane dell'inventario nazionale IFFI ci sono a meno di 100 e di 500 metri.\n\nSe il lotto è in P3 o in P4, o c'è una frana censita a meno di 100 metri, prima della proposta fai verificare a un tecnico cosa comporta per quell'edificio. Per un controllo ufficiale fa fede il piano dell'Autorità di bacino distrettuale.\n\nLa pagina del comune:\nhttps://lnkd.in/eHqkzGbZ",
+   "fonti": [
+    "pagina del comune di Genova su Vicinalia, letta il 1° dicembre 2026; report di esempio Vicinalia, blocco \"Rischio frane\" (mosaicatura PAI e inventario IFFI di ISPRA)."
+   ],
+   "immagine": "sito/2026-12-02-genova-frane.jpg",
+   "alt": "Titolo: Genova, il pericolo di frana si controlla casa per casa. Esempio illustrativo: una casa in piano, nessuna zona a rischio frane, e una casa sul pendio vicino al torrente, in zona P3. Sotto, la scala delle zone a rischio frane del piano di bacino: P1 moderato, P2 medio, P3 alto, P4 molto alto. In P3 o P4, o con una frana censita a meno di 100 metri, prima della proposta fai verificare a un tecnico cosa comporta per l'edificio.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "chi-ci-vive",
+   "data": "2026-12-03 17:00",
+   "rubrica": "Per chi lavora nel settore",
+   "testo": "Nella zona di via Pietro Custodi 3, a Milano, il 70% delle famiglie è composto da una sola persona. Nella media del comune è il 56%.\n\nLa zona è la sezione di censimento Istat dell'immobile, con 409 residenti a fine 2023. Nel blocco \"Chi ci vive\" del report mettiamo ogni dato della sezione accanto a quello di tutto il comune.\n\nNello stesso esempio le persone per famiglia sono 1,56, contro 1,85 a Milano. I laureati sono il 49%, nel comune il 32%. Il 35% delle abitazioni della sezione non ha residenti, a Milano il 13%.\n\nQuando prendi un incarico in una zona che conosci poco, questi numeri li hai in pochi minuti, con la fonte Istat. Se devi vendere un bilocale, sapere che sette famiglie su dieci sono di una persona ti aiuta a decidere come presentarlo. Se un cliente ti chiede della zona, gli rispondi con dati ufficiali e gli mostri da dove vengono.\n\nhttps://lnkd.in/efh7gW_3",
+   "fonti": [
+    "Vicinalia, report di esempio di via Pietro Custodi 3 (dati Istat, residenti al 31 dicembre 2023) letto il 29 novembre 2026, pagina Professionisti letta il 2 dicembre 2026."
+   ],
+   "immagine": "sito/2026-12-03-chi-ci-vive.jpg",
+   "alt": "Citofono illustrativo con dieci pulsanti, sette con l'icona di una persona sola e tre con due persone. Accanto: 70% delle famiglie della zona è di una persona sola, contro il 56% di tutta Milano. Sotto, barre di confronto tra la zona e Milano: persone per famiglia 1,56 e 1,85, laureati 49% e 32%, abitazioni senza residenti 35% e 13%. Esempio di via Pietro Custodi 3, Milano, dati Istat al 31/12/2023.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "scuole-vicine",
+   "data": "2026-12-04 15:00",
+   "rubrica": "Metodo, attualità o regola poco conosciuta",
+   "testo": "Da via Pietro Custodi 3, a Milano, la scuola primaria più vicina è a 268 metri. Entro un chilometro ci sono 8 primarie, 9 scuole dell'infanzia, 5 medie e 9 superiori.\n\nPer scuole, farmacie e ospedali nel report usiamo gli elenchi ufficiali: l'anagrafe delle scuole del Ministero dell'Istruzione e del Merito e gli elenchi del Ministero della Salute. Ogni sede è messa sulla mappa dal suo indirizzo, con il numero civico, e noi misuriamo la distanza in linea d'aria dalla casa.\n\nCosì prima della visita sai di che grado sono le scuole attorno e quanto distano. Per gli ospedali trovi anche i posti letto: nello stesso esempio il Gaetano Pini, a 953 metri, ne ha 303. La farmacia più vicina è a 149 metri.\n\nhttps://lnkd.in/ewwc2Y2p",
+   "fonti": [
+    "Vicinalia, report di esempio di via Pietro Custodi 3 del 1° dicembre 2026, blocco \"Servizi vicini\", letto il 3 dicembre 2026."
+   ],
+   "immagine": "sito/2026-12-04-scuole-vicine.jpg",
+   "alt": "Righello verticale in metri che parte da una casa e arriva a 1 km. Lungo il righello: farmacia a 149 m, scuola primaria a 268 m, scuola dell'infanzia a 325 m, liceo e istituto tecnico a 337 m, ospedale Capitanio con 80 posti letto a 785 m, ospedale Gaetano Pini con 303 posti letto a 953 m. Sotto, le scuole entro 1 km: 9 dell'infanzia, 8 primarie, 5 medie, 9 superiori. Esempio di via Pietro Custodi 3, Milano.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "mezzi-pubblici",
+   "data": "2026-12-07 17:00",
+   "rubrica": "Tema del report",
+   "testo": "A 120 metri dalla casa del nostro report di esempio, a Milano, fermano tre linee di autobus notturni: N15, N25 e N26. Se torni tardi dal lavoro, o hai figli che escono la sera, è un dato da sapere prima della proposta.\n\nNel blocco \"Mezzi pubblici\" del report trovi ogni fermata entro 500 metri, con la distanza e le linee che ci passano, presa dagli orari pubblicati dalle aziende di trasporto.\n\nNell'esempio le fermate sono 9, con 4 linee di tram e 6 di autobus. Alla stessa fermata a 120 metri passano anche i tram 3, 9 e 10 e l'autobus 71.\n\nCon l'elenco in mano controlli dove portano quelle linee e quanto ci metti ad arrivare al lavoro o a scuola.\n\nhttps://lnkd.in/ewwc2Y2p\n\n{hashtag|#|mobilità} #comprarecasa #immobiliare",
+   "fonti": [
+    "Vicinalia, report di esempio del 1° dicembre 2026, blocco \"Mezzi pubblici\" (orari GTFS di ATM Milano e Trenord), letto il 6 dicembre 2026."
+   ],
+   "immagine": "sito/2026-12-07-mezzi-pubblici.jpg",
+   "alt": "Titolo: Tre autobus notturni a 120 metri da casa. Cartello giallo di fermata: fermata più vicina P.za Ventiquattro Maggio, 119 metri dalla casa. Sotto, le linee che fermano qui: notturni N15, N25, N26; tram 3, 9, 10; autobus 71. A destra, con una luna: 9 fermate a meno di 500 metri, 10 linee, 4 di tram e 6 di autobus. Esempio dal report di Vicinalia, Milano, 1° dicembre 2026.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "suolo-consumato",
+   "data": "2026-12-08 16:00",
+   "rubrica": "Una parola o la domanda prima del rogito",
+   "testo": "A Napoli edifici, strade, piazzali e altre superfici coperte occupano il 63,7% del territorio comunale. Nella provincia sono il 34,9%, in Campania il 10,6%. Nel 2024 la superficie coperta in città è cresciuta di 13,4 ettari.\n\nPer l'ISPRA è suolo consumato, cioè coperto artificialmente: case, strade, parcheggi, piazzali, capannoni, cantieri e impianti fotovoltaici a terra.\n\nNel report guardiamo anche il cerchio attorno all'indirizzo: quanto suolo è già coperto entro 200 e 500 metri, e quanti ettari sono stati coperti o sono tornati permeabili nell'ultimo anno misurato, entro 500 metri e un chilometro.\n\nSe attorno alla casa che ti interessa risultano ettari coperti fra il 2023 e il 2024, lì un terreno è diventato edificio, strada, piazzale o cantiere. Quando vai a vederla, fai un giro dell'isolato e guarda che cosa è.\n\nhttps://lnkd.in/eeF7-qxA",
+   "fonti": [
+    "pagina del comune di Napoli su Vicinalia (ISPRA e SNPA, consumo di suolo, dati 2024) e blocco \"Quanto è già costruito qui\" del report di esempio, letti il 7 dicembre 2026."
+   ],
+   "immagine": "sito/2026-12-08-suolo-consumato.jpg",
+   "alt": "Una parola: suolo consumato, la parte di territorio coperta da edifici, strade, piazzali e altre superfici artificiali. Tre quadrettature con quadretti grigi per il coperto e verdi per il libero: Napoli 63,7%, provincia di Napoli 34,9%, Campania 10,6%. Sotto: nel report, attorno all'indirizzo, quanto suolo è coperto entro 200 e 500 metri e quanti ettari sono stati coperti o sono tornati permeabili nell'ultimo anno. Dati ISPRA e SNPA 2024.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "firenze-siti-contaminati",
+   "data": "2026-12-09 16:00",
+   "rubrica": "Comune della settimana",
+   "testo": "A Firenze 67 siti contaminati o ancora in verifica hanno la pratica di bonifica aperta, secondo le banche dati ufficiali. Altri 175 sono stati bonificati, o chiusi perché le analisi hanno escluso che servisse bonificare.\n\nL'elenco lo tiene la Regione e ISPRA lo raccoglie nella banca dati MOSAICO. Per la Toscana il dato che usiamo è aggiornato al 3 dicembre 2026.\n\nSe cerchi casa a Firenze, ti serve sapere se uno dei 67 siti aperti è vicino all'indirizzo che ti interessa.\n\nPer questo il nostro report elenca i siti aperti entro un chilometro dalla casa, in ordine di distanza, con la situazione di ognuno: bonifica in corso o ancora in verifica. Se ce n'è uno entro 500 metri, il giudizio è \"da considerare\".\n\nIn quel caso, prima di fare un'offerta, chiedi al Comune o all'ARPA della Toscana, che hanno il fascicolo, se l'area riguarda davvero l'immobile.\n\nhttps://lnkd.in/dCwHd8mg",
+   "fonti": [
+    "Vicinalia, pagina del comune di Firenze e pagina \"Siti contaminati\" (dati ISPRA, MOSAICO), lette l'8 dicembre 2026."
+   ],
+   "immagine": "sito/2026-12-09-firenze-siti-contaminati.jpg",
+   "alt": "Firenze: 242 siti con una pratica di bonifica. Due pile di fascicoli su uno scaffale: 175 bonificati o chiusi perché non serviva bonificare, timbro CHIUSI; 67 aperti, bonifica in corso o ancora in verifica, timbro APERTI. Per un indirizzo il report elenca i siti aperti entro un chilometro, in ordine di distanza. Fonte ISPRA, MOSAICO, al 3 dicembre 2026.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "confronto-cinque-immobili",
+   "data": "2026-12-10 17:00",
+   "rubrica": "Per chi lavora nel settore",
+   "testo": "Il tuo cliente ha visto tre case e non riesce a scegliere. Nei piani Pro e Studio di Vicinalia puoi mettere i report delle tre case uno accanto all'altro, fino a cinque immobili.\n\nAbbiamo organizzato il confronto per tema: per ognuno trovi l'esito e il dato principale di ogni casa. Su allagamenti, frane, terremoti e prezzi della zona vedi subito quale casa si distingue, senza aprire un PDF per casa.\n\nSe la seconda casa ha un \"da considerare\" sugli allagamenti e le altre due un favorevole, lo vedi insieme al cliente e decidi con lui che cosa far verificare al tecnico.\n\nQuando segui molti immobili, esporti i report in Excel o CSV, con l'esito di ogni tema, pronti per il gestionale.\n\nhttps://lnkd.in/efh7gW_3",
+   "fonti": [
+    "Vicinalia, pagine \"Professionisti\" e \"Report di zona per le agenzie immobiliari\", lette il 9 dicembre 2026."
+   ],
+   "immagine": "sito/2026-12-10-confronto-cinque-immobili.jpg",
+   "alt": "Fino a cinque case affiancate, tema per tema. Schema di esempio: una tabella con tre case e due colonne libere; righe allagamenti, frane, terremoti, prezzi della zona, siti contaminati, mezzi pubblici; in ogni cella il colore dell'esito: favorevole, da considerare, critico, informativo. Nei piani Pro e Studio di Vicinalia.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "aria-limiti-2030",
+   "data": "2026-12-11 15:00",
+   "rubrica": "Metodo, attualità o regola poco conosciuta",
+   "testo": "Il limite europeo per il biossido di azoto nell'aria, che viene soprattutto dal traffico, oggi è di 40 microgrammi per metro cubo come media dell'anno. Entro il 1° gennaio 2030 il limite da rispettare sarà di 20.\n\nLo stabilisce la nuova direttiva europea sulla qualità dell'aria, la 2024/2881. Oggi, 11 dicembre 2026, scade il termine entro cui gli Stati dell'Unione devono recepirla.\n\nPer le polveri PM10 vale lo stesso, 40 che diventano 20. Per le PM2.5, le più piccole, il limite di 25 scende a 10.\n\nNel nostro report, per ogni indirizzo, prendiamo le mappe dell'Agenzia europea dell'ambiente, che stimano la media dell'anno di questi inquinanti in ogni quadrato di un chilometro, e le confrontiamo con i limiti in vigore e con quelli del 2030. L'esito è verde quando l'aria della zona rispetta già i limiti del 2030.\n\nSe stai scegliendo fra due quartieri, per ciascuno vedi se l'aria sta già sotto i limiti del 2030 o solo sotto quelli di oggi.\n\nhttps://lnkd.in/dsKPszhh\n\n{hashtag|#|qualitàdellaria} #comprarecasa #ambiente",
+   "fonti": [
+    "Direttiva (UE) 2024/2881, art. 30, par. 1, e allegato I (tabelle 1 e 2), Gazzetta ufficiale dell'Unione europea, serie L, 20 novembre 2024, letta su EUR-Lex il 10 dicembre 2026; Vicinalia, pagina \"L'aria che si respira\", letta il 10 dicembre 2026."
+   ],
+   "immagine": "sito/2026-12-11-aria-limiti-2030.jpg",
+   "alt": "Dal 2030 i limiti europei per l'aria diventano più severi. Tre coppie di cerchi con superficie proporzionale: biossido di azoto 40 e poi 20, polveri PM10 40 e poi 20, polveri PM2.5 25 e poi 10 microgrammi per metro cubo come media dell'anno. Fonte: direttiva (UE) 2024/2881, allegato I.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  },
+  {
+   "slug": "piste-ciclabili",
+   "data": "2026-12-14 17:00",
+   "rubrica": "Tema del report",
+   "testo": "Se la casa che ti interessa è in centro, chiedi al Comune se l'indirizzo è in una zona a traffico limitato. Se lo è, chiedi anche se da residente hai diritto al permesso, con quali orari si passa e dove si parcheggia.\n\nNel report trovi queste domande per ogni indirizzo, nel blocco \"Piste ciclabili e strade pedonali\". Nello stesso blocco misuriamo, dalla mappa di OpenStreetMap, quanto ti muovi bene senza auto.\n\nPer la casa di Milano del report di esempio la pista ciclabile più vicina è a 120 metri. Entro 500 metri dalla casa ci sono 1,0 km di piste, entro un chilometro 1,7 km. Piazza Sant'Eustorgio, strada pedonale, è a 230 metri.\n\nSe pensi di usare poco l'auto, guarda insieme le due cose: quanto ti muovi in bici e a piedi, e se sotto casa puoi entrare e parcheggiare.",
+   "fonti": [
+    "Vicinalia, report di esempio del 1° dicembre 2026, blocco \"Piste ciclabili e strade pedonali\" (OpenStreetMap), letto il 13 dicembre 2026."
+   ],
+   "immagine": "sito/2026-12-14-piste-ciclabili.jpg",
+   "alt": "Fascia verde come una pista ciclabile con tre numeri: pista ciclabile più vicina a 120 metri, 1,0 km di piste entro 500 metri, piazza Sant'Eustorgio pedonale a 230 metri. Sotto, un cartello ZTL con le domande da fare al Comune: se l'indirizzo è in ZTL, il permesso da residente, gli orari, dove si parcheggia.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
+  }
+ ]
+}
