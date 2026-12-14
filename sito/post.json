@@ -700,6 +700,22 @@
     "glossario": [],
     "guide": []
    }
+  },
+  {
+   "slug": "ipoteca-mutuo-estinto",
+   "data": "2026-12-15 09:00",
+   "rubrica": "La domanda prima del rogito",
+   "testo": "Quando il venditore finisce di pagare il mutuo alla banca, l'ipoteca che lo garantiva si estingue da sola, alla data in cui il debito è chiuso. Lo dice l'articolo 40-bis del Testo unico bancario.\n\nEntro trenta giorni la banca manda la comunicazione al conservatore dei registri immobiliari, che poi cancella l'ipoteca d'ufficio. Non serve il notaio e il venditore non paga niente. La banca può bloccare la cancellazione solo se comunica, nello stesso termine, un motivo giustificato per mantenerla.\n\nAl venditore la banca rilascia anche la quietanza con la data in cui il mutuo è estinto. Se nei registri l'ipoteca risulta ancora, chiedigli prima di tutto quella.\n\nNel nostro report l'abbiamo messa tra le domande da fare al notaio: \"Sull'immobile risultano ipoteche, pignoramenti o altri gravami? Come e quando verranno cancellati?\" Il notaio controlla i registri prima dell'atto, e dalla sua risposta sai se resta qualcosa da chiudere e chi deve farlo.",
+   "fonti": [
+    "D.Lgs. 1° settembre 1993, n. 385 (Testo unico bancario), articolo 40-bis, commi 1, 2, 3, 4, 5 e 6, testo vigente letto su Normattiva il 14 dicembre 2026; Vicinalia, report di esempio, domande al notaio, letto il 13 dicembre 2026."
+   ],
+   "immagine": "sito/2026-12-15-ipoteca-mutuo-estinto.jpg",
+   "alt": "Schema su fondo blu: un foglio dei registri immobiliari con la riga «Ipoteca a garanzia di un mutuo» barrata e il timbro CANCELLATA. Sotto, tre passaggi: debito chiuso, entro 30 giorni la banca avvisa il conservatore, il conservatore cancella l'ipoteca d'ufficio e gratis.",
+   "collegamenti": {
+    "comuni": [],
+    "glossario": [],
+    "guide": []
+   }
   }
  ]
 }
