@@ -719,6 +719,27 @@
       "titolo": "Mutuo finito di pagare: l'ipoteca si estingue da sola",
       "titolo_google": "Mutuo estinto: l'ipoteca si estingue da sola",
       "descrizione": "Finito il mutuo, la banca ha trenta giorni per avvisare il conservatore, che cancella l'ipoteca d'ufficio, senza notaio e senza spese. Cosa dice la legge."
+    },
+    {
+      "slug": "enna-residenti",
+      "data": "2026-12-16 16:00",
+      "rubrica": "Comune della settimana",
+      "testo": "Enna aveva 27.894 residenti al censimento 2011. A fine 2023 erano 25.332: 2.562 persone in meno, il 9,2%.\n\nSe compri casa a Enna e pensi di rivenderla o affittarla tra qualche anno, questo numero ti riguarda: in città abitano meno persone che nel 2011.\n\nQuando parli con l'agenzia, chiedi da quanti mesi sono in vendita le case simili nella stessa zona e quante ne ha vendute nell'ultimo anno. Con le risposte capisci quanto si muove il mercato in quella parte della città e puoi confrontarle con il prezzo chiesto.\n\nAbbiamo messo questi numeri nella pagina di Enna su Vicinalia, con i redditi dichiarati e i servizi del comune.",
+      "fonti": [
+        "Istat, dati per sezione di censimento, residenti a fine 2023 e censimento 2011, dalla pagina del comune di Enna su vicinalia.com, letta il 15 dicembre 2026."
+      ],
+      "immagine": "sito/2026-12-16-enna-residenti.jpg",
+      "alt": "Muro di pietra chiara con cento finestre ad arco, una per ogni punto percentuale dei residenti di Enna al censimento 2011. Nove finestre in basso sono chiuse da persiane verdi: i residenti in meno a fine 2023, il 9,2%.",
+      "collegamenti": {
+        "comuni": [
+          "086009"
+        ],
+        "glossario": [],
+        "guide": []
+      },
+      "titolo": "Enna ha perso il 9,2% dei residenti dal 2011",
+      "titolo_google": "Enna: 9,2% di residenti in meno dal 2011",
+      "descrizione": "A Enna 2.562 residenti in meno tra il censimento 2011 e la fine del 2023. Cosa chiedere all'agenzia se pensi di rivendere o affittare casa."
     }
   ]
 }
