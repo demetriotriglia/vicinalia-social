@@ -740,6 +740,25 @@
       "titolo": "Catania ha coperto 198 ettari di terreno nel 2025",
       "titolo_google": "Consumo di suolo a Catania: 198 ettari in più nel 2025",
       "descrizione": "Nel 2025 Catania ha coperto 198 ettari di terreno, più di ogni altro capoluogo. Cosa guardare attorno alla casa prima di comprare a Catania."
+    },
+    {
+      "slug": "vincoli-paesaggio-marche",
+      "data": "2026-12-17 17:00",
+      "rubrica": "Per chi lavora nel settore",
+      "testo": "Da questa settimana, per una casa nelle Marche il nostro report ti dice se l'area ricade in un vincolo di paesaggio dell'articolo 142, come la fascia di 300 metri dal mare, con la lettera, e a che distanza è il vincolo più vicino. Il dato viene dalla carta SITAP del Ministero della Cultura.\n\nLa legge vale in tutta Italia. Il D.Lgs. 42/2004, all'articolo 142, comma 1, lettere a, b, c e d, tutela la fascia di 300 metri dalla riva del mare e dei laghi, i 150 metri per sponda lungo fiumi e torrenti iscritti negli elenchi delle acque pubbliche e, sull'Appennino, le montagne sopra i 1.200 metri.\n\nIl comma 2 esclude le aree che al 6 settembre 1985 erano zone A o B del piano regolatore. Come era classificata l'area in quella data lo sa l'ufficio tecnico del Comune.\n\nSe guardi il report e senti l'ufficio tecnico quando prendi l'incarico, sai già se chi vuole chiudere il balcone con una veranda dovrà chiedere prima l'autorizzazione paesaggistica, che serve per i lavori che cambiano l'aspetto esterno.",
+      "fonti": [
+        "D.Lgs. 22 gennaio 2004, n. 42, articolo 142, commi 1 (lettere a, b, c, d) e 2, testo vigente letto su Normattiva il 15 dicembre 2026; Vicinalia, pagina \"Vincoli, incendi e rumore\", letta il 16 dicembre 2026; SITAP, Ministero della Cultura."
+      ],
+      "immagine": "sito/2026-12-17-vincoli-marche.jpg",
+      "alt": "Una fascia tratteggiata di 300 metri tra il mare e le case, con tre case rosse dentro, area vincolata secondo il D.Lgs. 42/2004, art. 142, comma 1, lettera a. Sotto, le altre fasce: 300 metri attorno ai laghi, 150 metri per sponda lungo i fiumi in elenco, montagne sopra i 1.200 metri sull'Appennino. La legge esclude le aree che nel 1985 erano zone A o B del piano.",
+      "collegamenti": {
+        "comuni": [],
+        "glossario": [],
+        "guide": []
+      },
+      "titolo": "Marche: nel report i vincoli di paesaggio dell'articolo 142",
+      "titolo_google": "Vincolo paesaggistico 300 metri dal mare: Marche",
+      "descrizione": "La fascia di 300 metri dal mare e dai laghi, i fiumi e le montagne sopra i 1.200 metri: cosa dice l'articolo 142 e cosa chiedere al Comune."
     }
   ]
 }
