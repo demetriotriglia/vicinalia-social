@@ -759,6 +759,25 @@
       "titolo": "Marche: nel report i vincoli di paesaggio dell'articolo 142",
       "titolo_google": "Vincolo paesaggistico 300 metri dal mare: Marche",
       "descrizione": "La fascia di 300 metri dal mare e dai laghi, i fiumi e le montagne sopra i 1.200 metri: cosa dice l'articolo 142 e cosa chiedere al Comune."
+    },
+    {
+      "slug": "prelazione-agraria-terreni",
+      "data": "2026-12-18 09:00",
+      "rubrica": "Una regola poco conosciuta",
+      "testo": "Se compri un terreno agricolo che un coltivatore diretto lavora in affitto da almeno due anni, e il venditore non gli ha notificato la vendita, lui può riscattarlo da te entro un anno dalla trascrizione del rogito. La legge esclude i terreni che il piano regolatore destina a uso edificatorio, industriale o turistico.\n\nSi chiama prelazione agraria: la legge 590/1965, articolo 8, comma 1, dà all'affittuario il diritto di comprare a parità di condizioni (i due anni li fissa la legge 817/1971, articolo 7). Se l'affittuario non c'è, il diritto passa al coltivatore diretto confinante e, dal 2016, all'imprenditore agricolo professionale confinante, con i requisiti di legge.\n\nIl venditore deve mandare a chi ha il diritto, per raccomandata, il preliminare con il prezzo e il tuo nome. Chi lo riceve ha 30 giorni per decidere.\n\nL'esclusione vale anche se il piano regolatore è solo adottato. La destinazione del terreno la trovi nel certificato di destinazione urbanistica del Comune.\n\nNel nostro report sul terreno abbiamo messo chi lo coltiva oggi, anche con un accordo a voce, tra le domande per il venditore. La prelazione di affittuari e confinanti è tra quelle per il notaio.",
+      "fonti": [
+        "Legge 26 maggio 1965, n. 590, articolo 8, commi 1, 2, 4 e 5; legge 14 agosto 1971, n. 817, articolo 7, commi 1 e 2, numeri 2 e 2-bis; testi vigenti letti su Normattiva il 17 dicembre 2026. Vicinalia, pagina \"Terreni\", letta il 17 dicembre 2026."
+      ],
+      "immagine": "sito/2026-12-18-prelazione-agraria.jpg",
+      "alt": "Schema di campi visti dall'alto: al centro il terreno in vendita, coltivato dall'affittuario coltivatore diretto da almeno due anni, con il diritto di prelazione; intorno quattro terreni confinanti, i cui coltivatori diretti hanno il diritto solo se non c'è un affittuario. Sotto: 30 giorni per decidere da quando arriva il preliminare per raccomandata, 1 anno per riscattare il terreno dalla trascrizione se la notifica è mancata. Esclusi i terreni che il piano regolatore destina a uso edificatorio, industriale o turistico.",
+      "collegamenti": {
+        "comuni": [],
+        "glossario": [],
+        "guide": []
+      },
+      "titolo": "Prelazione agraria: chi coltiva il terreno in affitto può comprarlo al posto tuo",
+      "titolo_google": "Prelazione agraria: affittuario e confinante, 30 giorni e riscatto",
+      "descrizione": "Chi ha diritto di prelazione su un terreno agricolo, come va notificata la vendita, quando scatta il riscatto entro un anno e quali terreni sono esclusi."
     }
   ]
 }
