@@ -7,3 +7,5 @@ Campi di ogni post: `slug`, `data` (AAAA-MM-GG HH:MM, Europe/Rome), `rubrica`, `
 La cartella `sito/` non si cancella: le immagini servono al sito.
 
 Senza `titolo` e `descrizione` il post non esce sul sito. Niente puntini finali, niente trattini lunghi, niente doppioni tra i post. Il sito non rilegge i post già importati: una correzione a un post già pubblicato va fatta anche sul sito.
+
+Prima di ogni push: `python3 sito/controlla.py`. Conta i caratteri di titolo, `titolo_google` e descrizione con le stesse misure del sito e dice quale post resterebbe fermo. Se esce con un errore si corregge il post e si rilancia: il push si fa solo quando risponde "Titoli e descrizioni a posto."
