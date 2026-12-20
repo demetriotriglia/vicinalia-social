@@ -778,6 +778,25 @@
       "titolo": "Prelazione agraria: chi coltiva il terreno in affitto può comprarlo al posto tuo",
       "titolo_google": "Prelazione agraria: chi ha diritto, 30 giorni e riscatto",
       "descrizione": "Chi ha diritto di prelazione su un terreno agricolo, come va notificata la vendita, quando scatta il riscatto entro un anno e quali terreni sono esclusi."
+    },
+    {
+      "slug": "erosione-costa-rimini",
+      "data": "2026-12-21 17:00",
+      "rubrica": "Un tema del report",
+      "testo": "A Rimini, in via Castagnevizza, il mare è a circa 410 metri e il tratto di riva naturale più vicino è arretrato di oltre 5 metri tra il 2006 e il 2020. Entro un chilometro da quel punto di costa, il 40% della riva naturale è avanzato e il 36% è rimasto stabile.\n\nSono due delle righe che il nostro report scrive per una casa vicino al mare.\n\nIl dato viene dalla linea di costa 2020 di ISPRA, che divide i 14.858 chilometri della costa italiana in 99.229 tratti, disegnati dalle foto aeree scattate tra il 2017 e il 2020. ISPRA considera in erosione un tratto dove la riva, rispetto al 2006, è arretrata di oltre 5 metri, in avanzamento dove è avanzata di oltre 5 metri, stabile dove si è spostata meno di 5 metri.\n\nIl report misura la distanza dall'indirizzo alla costa e guarda la riva naturale, spiagge e falesie, lasciando da parte porti e opere di difesa. Ti dice la tendenza del tratto più vicino, come si divide la costa naturale entro un chilometro dal punto di costa più vicino e quali opere di difesa ci sono in quel tratto, come scogliere e pennelli. Se il tratto più vicino è in erosione ed è a meno di un chilometro da casa, il blocco diventa \"Da considerare\".\n\nSe stai guardando una casa al mare, con questo blocco sai se la riva più vicina si è ritirata tra il 2006 e il 2020. Vincoli e fasce di rispetto sulla costa li indicano il piano regionale delle coste e il Comune.",
+      "fonti": [
+        "ISPRA, linea di costa 2020, Portale Coste, licenza CC BY 4.0; Vicinalia, pagina \"Distanza dal mare ed erosione della costa\", letta il 20 dicembre 2026."
+      ],
+      "immagine": "sito/2026-12-21-costa-erosione.jpg",
+      "alt": "Schema non in scala di un chilometro di costa a Rimini, via Castagnevizza: il mare a sinistra, la riva divisa in tratti colorati, il tratto più vicino in erosione segnato con un cerchio e la casa a circa 410 metri. Sotto, la barra della riva naturale entro un chilometro: 40% avanzata, 36% stabile, 24% in erosione o non indicata. Fonte ISPRA, linea di costa 2020.",
+      "collegamenti": {
+        "comuni": [],
+        "glossario": [],
+        "guide": []
+      },
+      "titolo": "Casa al mare: come si è mossa la riva tra il 2006 e il 2020",
+      "titolo_google": "Erosione della costa: come capirlo prima di comprare casa",
+      "descrizione": "Distanza dal mare, tendenza della riva più vicina e opere di difesa: cosa dice il report per una casa sulla costa, con l'esempio di Rimini."
     }
   ]
 }
