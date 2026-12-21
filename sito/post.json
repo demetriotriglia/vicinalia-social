@@ -797,6 +797,27 @@
       "titolo": "Casa al mare: come si è mossa la riva tra il 2006 e il 2020",
       "titolo_google": "Erosione della costa: come capirlo prima di comprare casa",
       "descrizione": "Distanza dal mare, tendenza della riva più vicina e opere di difesa: cosa dice il report per una casa sulla costa, con l'esempio di Rimini."
+    },
+    {
+      "slug": "microzonazione-sismica",
+      "data": "2026-12-22 09:00",
+      "rubrica": "Una parola",
+      "testo": "Due case nello stesso comune hanno la stessa zona sismica, anche se una poggia sulla roccia e l'altra su sabbie e argille. La differenza la misura la microzonazione sismica, che può dare risposte diverse anche per case a poche centinaia di metri l'una dall'altra.\n\nÈ lo studio del Comune che divide il territorio in piccole zone secondo come risponde il terreno a un terremoto. La PGA, l'accelerazione massima del suolo, è calcolata su roccia, e sopra la roccia c'è quasi sempre altro: sabbie, argille, riempimenti, pendii. Gli studi li raccoglie il Dipartimento della Protezione Civile e li pubblica il CNR sul portale WebMS.\n\nLo studio distingue le zone stabili, quelle stabili ma che amplificano le scosse e quelle instabili, dove il suolo può franare, liquefarsi o rompersi lungo una faglia. Si fa per livelli. Il livello 1 disegna zone omogenee per tipo di terreno; i livelli 2 e 3 aggiungono indagini e danno il fattore di amplificazione, cioè quante volte il terreno di quel punto moltiplica lo scuotimento rispetto alla roccia. Un fattore 1,5 vuol dire che lì lo scuotimento è una volta e mezza quello su roccia.\n\nNel nostro report trovi lo studio del Comune nel blocco \"Come trema il terreno sotto casa\", con il fattore, il livello dello studio e le instabilità segnalate sul lotto e vicino.",
+      "fonti": [
+        "Vicinalia, glossario, voce \"Microzonazione sismica\", letta il 21 dicembre 2026; studi di microzonazione sismica del Dipartimento della Protezione Civile pubblicati dal CNR-IGAG su webms.it, licenza CC BY 4.0."
+      ],
+      "immagine": "sito/2026-12-22-microzonazione.jpg",
+      "alt": "Schema in sezione, non in scala: a sinistra una casa sulla roccia con un'onda piccola, lo scuotimento di riferimento; a destra una casa su sabbie, argille e riempimenti con un'onda grande, perché il terreno può amplificare le scosse. Sotto, i tre tipi di zona della microzonazione sismica: stabili, stabili con amplificazione, instabili.",
+      "collegamenti": {
+        "comuni": [],
+        "glossario": [
+          "microzonazione-sismica"
+        ],
+        "guide": []
+      },
+      "titolo": "Microzonazione sismica: come trema il terreno sotto casa",
+      "titolo_google": "Microzonazione sismica: cos'è e cosa dice su una casa",
+      "descrizione": "Cos'è la microzonazione sismica, come distingue zone stabili, che amplificano e instabili, e cosa dice il fattore di amplificazione su una casa."
     }
   ]
 }
