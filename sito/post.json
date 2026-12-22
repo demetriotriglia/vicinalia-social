@@ -818,6 +818,28 @@
       "titolo": "Microzonazione sismica: come trema il terreno sotto casa",
       "titolo_google": "Microzonazione sismica: cos'è e cosa dice su una casa",
       "descrizione": "Cos'è la microzonazione sismica, come distingue zone stabili, che amplificano e instabili, e cosa dice il fattore di amplificazione su una casa."
+    },
+    {
+      "slug": "bolzano-libro-fondiario",
+      "data": "2026-12-23 16:00",
+      "rubrica": "Il comune della settimana",
+      "testo": "A Bolzano diventi proprietario di una casa nel momento in cui il tuo diritto viene iscritto nel libro fondiario, il registro pubblico degli immobili del sistema tavolare.\n\nLo stabilisce l'articolo 2 del Regio decreto 499 del 1929, ancora in vigore, che su questo punto modifica il Codice civile: la proprietà e gli altri diritti reali sugli immobili, quando passano per contratto, si acquistano solo con l'iscrizione nel libro fondiario. Vale anche per modificarli o estinguerli.\n\nL'iscrizione la ordina il giudice tavolare. Prima controlla che nel libro fondiario non risulti alcun ostacolo e che i documenti presentati abbiano i requisiti di legge (articolo 94 della legge allegata al decreto).\n\nSe compri a Bolzano, i diritti e gli oneri reali che pesano sull'immobile li leggi nella sua partita tavolare. Il giorno del rogito chiedi al notaio quando sarà presentata la domanda di iscrizione. Il momento della domanda conta, perché il grado dell'iscrizione, cioè la sua precedenza rispetto alle altre sullo stesso immobile, dipende dal numero d'ordine che l'ufficio tavolare dà alla domanda (articolo 29), e il giudice decide in base allo stato del libro fondiario al momento in cui la domanda è stata presentata (articolo 93).\n\nNella pagina che abbiamo dedicato a Bolzano, la parte sul catasto ti dice che qui vale il sistema del libro fondiario.",
+      "fonti": [
+        "R.D. 28 marzo 1929, n. 499, art. 2, e legge generale sui libri fondiari allegata, art. 29, 93 e 94, testo vigente su Normattiva, letto il 22 dicembre 2026",
+        "Vicinalia, pagina comune di Bolzano, letta il 22 dicembre 2026"
+      ],
+      "immagine": "sito/2026-12-23-bolzano-libro-fondiario.jpg",
+      "alt": "Schema su fondo verde scuro con montagne: un libro fondiario aperto con la partita tavolare e il timbro Iscritto per ordine del giudice tavolare, e tre passaggi: rogito, domanda di iscrizione con numero d'ordine, iscrizione che rende proprietario.",
+      "collegamenti": {
+        "comuni": [
+          "021008"
+        ],
+        "glossario": [],
+        "guide": []
+      },
+      "titolo": "A Bolzano la casa diventa tua con l'iscrizione nel libro fondiario",
+      "titolo_google": "Libro fondiario a Bolzano: quando diventi proprietario",
+      "descrizione": "A Bolzano la proprietà di una casa passa con l'iscrizione nel libro fondiario: cosa dice il R.D. 499/1929 e cosa chiedere al notaio."
     }
   ]
 }
