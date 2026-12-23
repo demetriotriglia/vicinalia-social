@@ -840,6 +840,26 @@
       "titolo": "A Bolzano la casa diventa tua con l'iscrizione nel libro fondiario",
       "titolo_google": "Libro fondiario a Bolzano: quando diventi proprietario",
       "descrizione": "A Bolzano la proprietà di una casa passa con l'iscrizione nel libro fondiario: cosa dice il R.D. 499/1929 e cosa chiedere al notaio."
+    },
+    {
+      "slug": "collegamento-gestionale",
+      "data": "2026-12-24 17:00",
+      "rubrica": "Per chi lavora nel settore",
+      "testo": "Se nel tuo gestionale ogni scheda immobile ha già l'indirizzo, un pulsante può aprire la zona di quell'immobile su Vicinalia senza che tu debba riscrivere niente. Il pulsante è un collegamento che porta dentro l'indirizzo della scheda.\n\nChi lo apre arriva sulla pagina dell'immobile con la ricerca già fatta. Vede il lotto sulla mappa catastale, foglio e particella, e l'indice di vivibilità della zona da 0 a 100, gratis per ogni indirizzo. Da lì, se ti serve, crei il report completo.\n\nIl collegamento accetta tre modi di indicare l'immobile. Il primo è l'indirizzo. Se l'incarico arriva con i dati catastali, usi il codice Istat del comune con foglio e particella, più la sezione dove il comune ne ha una. Se hai solo il punto sulla mappa, bastano latitudine e longitudine.\n\nPer un terreno aggiungi tipo=terreno, e la pagina parte dalla scheda del terreno con superficie, pendenza e quota.\n\nA chi sviluppa il gestionale chiedi una riga di HTML, che trovi pronta da copiare nella nostra pagina delle integrazioni. Gli spazi e le virgole dell'indirizzo vanno codificati, e qualunque linguaggio di programmazione lo fa da solo. Non c'è nessun sistema da collegare.\n\nLo stesso collegamento lo puoi mettere in un'email: chi la riceve apre la pagina dell'immobile con un clic.\n\nPer provarlo abbiamo aperto il collegamento di esempio con Via Dante 7 a Milano: la pagina mostra il lotto di foglio 387, particella 116, con il suo indice di vivibilità.",
+      "fonti": [
+        "Vicinalia, pagina \"Integrazioni: il report dentro il tuo gestionale e il tuo sito\", letta il 23 dicembre 2026",
+        "Vicinalia, pagina dell'immobile aperta con il collegamento di esempio, il 23 dicembre 2026"
+      ],
+      "immagine": "sito/2026-12-24-collegamento-gestionale.jpg",
+      "alt": "Schema su fondo azzurro grigio: la scheda immobile di un gestionale con il campo indirizzo evidenziato e il pulsante Analizza la zona, una freccia verso la pagina di Vicinalia con il lotto sulla mappa e l'indice di vivibilità, e i tre modi di comporre il collegamento: indirizzo, dati catastali, coordinate.",
+      "collegamenti": {
+        "comuni": [],
+        "glossario": [],
+        "guide": []
+      },
+      "titolo": "Il pulsante nel gestionale che apre la zona dell'immobile",
+      "titolo_google": "Gestionale immobiliare: un pulsante per analizzare la zona",
+      "descrizione": "Un collegamento con l'indirizzo della scheda apre su Vicinalia il lotto, foglio e particella e l'indice di vivibilità, senza riscrivere nulla."
     }
   ]
 }
