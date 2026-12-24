@@ -860,6 +860,28 @@
       "titolo": "Il pulsante nel gestionale che apre la zona dell'immobile",
       "titolo_google": "Gestionale immobiliare: un pulsante per analizzare la zona",
       "descrizione": "Un collegamento con l'indirizzo della scheda apre su Vicinalia il lotto, foglio e particella e l'indice di vivibilità, senza riscrivere nulla."
+    },
+    {
+      "slug": "cdu-terreno-atto",
+      "data": "2026-12-25 09:00",
+      "rubrica": "Una regola poco conosciuta",
+      "testo": "Se compri un terreno, all'atto di vendita va allegato il certificato di destinazione urbanistica del Comune, il CDU. Senza, l'atto è nullo e non si può trascrivere nei registri immobiliari.\n\nLo stabilisce l'articolo 30, comma 2, del DPR 380/2001, il testo unico dell'edilizia. Vale per gli atti tra vivi che trasferiscono o costituiscono diritti reali sui terreni o ne sciolgono la comunione. Il CDU riporta cosa prevede il piano urbanistico per quelle particelle: la zona, quanto si può costruire e i vincoli.\n\nIl certificato non serve per le pertinenze di un edificio censito nel catasto urbano, se l'area in tutto resta sotto i 5.000 metri quadrati.\n\nIl Comune deve rilasciarlo entro 30 giorni dalla domanda (comma 3). Vale un anno, se il venditore dichiara che nel frattempo il piano non è cambiato. Quando il Comune non risponde in tempo, il venditore può sostituirlo con una sua dichiarazione sulla domanda presentata e sulla destinazione del terreno nel piano (comma 4).\n\nUn atto già firmato senza CDU si può confermare dopo, anche da una sola delle parti, con un atto pubblico o autenticato e un certificato sulle prescrizioni del giorno del primo atto (comma 4-bis).\n\nIl comma 10 esclude le divisioni ereditarie, le donazioni tra coniugi e tra parenti in linea retta, i testamenti e gli atti su ipoteche e servitù.\n\nIl CDU si chiede all'ufficio tecnico del Comune indicando foglio e particelle. Se hai solo l'indirizzo, foglio e particella li trovi gratis sulla nostra pagina dell'immobile.",
+      "fonti": [
+        "DPR 6 giugno 2001, n. 380, art. 30, commi 2, 3, 4, 4-bis e 10, testo vigente su Normattiva, letto il 24 dicembre 2026",
+        "Vicinalia, glossario, voce \"Certificato di destinazione urbanistica (CDU)\", letta il 24 dicembre 2026"
+      ],
+      "immagine": "sito/2026-12-25-cdu-terreni.jpg",
+      "alt": "Schema su fondo verde oliva scuro: due atti di vendita affiancati, il primo con il CDU allegato con una graffetta e l'etichetta Si trascrive, il secondo senza certificato e con il timbro rosso Nullo; sotto tre riquadri: 30 giorni per il rilascio, 1 anno di validità, 5.000 metri quadrati per le pertinenze.",
+      "collegamenti": {
+        "comuni": [],
+        "glossario": [
+          "certificato-di-destinazione-urbanistica"
+        ],
+        "guide": []
+      },
+      "titolo": "Vendita di un terreno: senza CDU allegato l'atto è nullo",
+      "titolo_google": "CDU nella vendita di un terreno: quando serve e quando no",
+      "descrizione": "Il DPR 380/2001 vuole il certificato di destinazione urbanistica allegato all'atto di vendita di un terreno: eccezioni, tempi, validità e rimedi."
     }
   ]
 }
