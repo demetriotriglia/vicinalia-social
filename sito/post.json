@@ -882,6 +882,26 @@
       "titolo": "Vendita di un terreno: senza CDU allegato l'atto è nullo",
       "titolo_google": "CDU nella vendita di un terreno: quando serve e quando no",
       "descrizione": "Il DPR 380/2001 vuole il certificato di destinazione urbanistica allegato all'atto di vendita di un terreno: eccezioni, tempi, validità e rimedi."
+    },
+    {
+      "slug": "natura-2000-valutazione-incidenza",
+      "data": "2026-12-28 17:00",
+      "rubrica": "Un tema del report",
+      "testo": "Se la casa che vuoi comprare sta dentro un sito Natura 2000, i lavori che possono avere effetti su habitat e specie protette passano dalla valutazione di incidenza, la VIncA.\n\nNatura 2000 è la rete europea delle zone tutelate per habitat, piante e animali. In Italia sono 2.649 siti nell'edizione di fine 2024, uscita a dicembre 2025 dall'Agenzia europea dell'ambiente. Ci sono le zone di protezione speciale per gli uccelli selvatici (ZPS) e le zone di conservazione di habitat e specie (SIC o ZSC).\n\nLa regola è nel DPR 357/1997. Per l'articolo 5, comma 3, chi propone un intervento che può avere \"incidenze significative\" sul sito presenta uno studio, e l'articolo 6 estende l'obbligo alle ZPS. La Regione, o la Provincia autonoma, stabilisce come si presenta lo studio e chi lo verifica (comma 5); senza tempi fissati, la verifica si fa entro sessanta giorni (comma 6).\n\nNel nostro report il blocco \"Parchi e aree naturali protette\" cerca i siti Natura 2000 e i parchi e le riserve dell'elenco del Ministero dell'Ambiente che toccano il lotto o stanno entro 5 km. Per ciascun elenco riporta fino a tre aree, dalla più vicina, con nome, codice, tipo e distanza dai confini. Se il lotto è dentro un'area, ti dice quanta parte del lotto è coperta.\n\nQuando l'immobile è dentro un'area o a meno di 500 metri, il report spiega cosa comporta. Nei parchi e nelle riserve valgono il piano e il regolamento dell'ente gestore, che possono porre limiti a nuove costruzioni, ampliamenti e usi del terreno.",
+      "fonti": [
+        "Vicinalia, pagina \"Parchi e aree naturali protette\", letta il 27 dicembre 2026",
+        "DPR 8 settembre 1997, n. 357, art. 5, commi 3, 5 e 6, e art. 6, testo vigente su Normattiva, letto il 27 dicembre 2026"
+      ],
+      "immagine": "sito/2026-12-28-natura-2000.jpg",
+      "alt": "Schema su fondo rosa sabbia: una mappa rotonda con un'area tratteggiata verde, il sito Natura 2000, e una casa al suo interno con un cerchio di 500 metri; a destra tre riquadri: dentro il sito, entro 500 metri, entro 5 chilometri; sotto il numero 2.649 siti Natura 2000 in Italia.",
+      "collegamenti": {
+        "comuni": [],
+        "glossario": [],
+        "guide": []
+      },
+      "titolo": "Casa in un sito Natura 2000: quando serve la VIncA",
+      "titolo_google": "Natura 2000 e valutazione di incidenza: casa e lavori",
+      "descrizione": "Se la casa è in un sito Natura 2000, i lavori che possono incidere su habitat e specie passano dalla VIncA: la regola del DPR 357/1997 e il report."
     }
   ]
 }
