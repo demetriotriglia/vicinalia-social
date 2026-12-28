@@ -902,6 +902,30 @@
       "titolo": "Casa in un sito Natura 2000: quando serve la VIncA",
       "titolo_google": "Natura 2000 e valutazione di incidenza: casa e lavori",
       "descrizione": "Se la casa è in un sito Natura 2000, i lavori che possono incidere su habitat e specie passano dalla VIncA: la regola del DPR 357/1997 e il report."
+    },
+    {
+      "slug": "casa-donazione-legge-182-2025",
+      "data": "2026-12-29 09:00",
+      "rubrica": "La domanda prima del rogito",
+      "testo": "Se la casa che vuoi comprare è arrivata al venditore con una donazione, la regola che complicava questi acquisti è cambiata con la legge 182/2025, in vigore dal 18 dicembre 2025.\n\nQuando una donazione intacca la quota di eredità che la legge riserva a certi familiari, i legittimari, questi possono chiederne la riduzione. Con il testo precedente potevano chiedere la restituzione della casa anche a chi l'aveva comprata dal donatario. Lo scopo scritto nell'articolo 44 è rendere più semplice vendere i beni donati e darli in garanzia.\n\nOggi l'articolo 563 del codice civile stabilisce che la riduzione della donazione non pregiudica chi ha comprato l'immobile dal donatario. Il donatario compensa in denaro i legittimari.\n\nResta un'eccezione, all'articolo 2652, numero 1: se la domanda di riduzione è stata trascritta prima che lo fosse il tuo atto di acquisto, la sentenza che la accoglie vale anche contro di te.\n\nPer le successioni aperte prima del 18 dicembre 2025 la regola nuova vale dal 18 giugno 2026. Fanno eccezione i casi in cui entro quel giorno i legittimari hanno notificato e trascritto una domanda di riduzione o un atto di opposizione alla donazione, e le opposizioni già notificate e trascritte con il testo precedente.\n\nAl notaio, prima del preliminare, chiedi da quale atto viene la proprietà del venditore e se nei registri immobiliari ci sono domande di riduzione o opposizioni trascritte.\n\nLa domanda sulla provenienza è nella lista divisa per destinatario del nostro report.",
+      "fonti": [
+        "Legge 2 dicembre 2025, n. 182, articolo 44, commi 1 e 2, letta su Normattiva il 28 dicembre 2026",
+        "Codice civile, articoli 563 e 2652, primo comma, numero 1, testo vigente letto su Normattiva il 28 dicembre 2026",
+        "Vicinalia, guide \"Domande da fare al venditore prima di comprare casa\" e \"Due diligence immobiliare: la checklist\", lette il 28 dicembre 2026"
+      ],
+      "immagine": "sito/2026-12-29-casa-donazione.jpg",
+      "alt": "Schema su fondo crema: chi dona, chi riceve e tu, collegati da frecce con le parole dona e vende; i legittimari chiedono la riduzione e ricevono denaro dal donatario, mentre la freccia verso chi compra è sbarrata e accanto a te c'è uno scudo verde. Sotto il riquadro dell'eccezione sull'articolo 2652 e le date 18/12/2025 e 18/06/2026.",
+      "collegamenti": {
+        "comuni": [],
+        "glossario": [],
+        "guide": [
+          "domande-da-fare-al-venditore-prima-di-comprare-casa",
+          "due-diligence-immobiliare-checklist"
+        ]
+      },
+      "titolo": "Comprare una casa che il venditore ha ricevuto in donazione",
+      "titolo_google": "Comprare una casa donata: cosa cambia con la legge 182/2025",
+      "descrizione": "Con la legge 182/2025 la riduzione della donazione non pregiudica chi compra dal donatario: l'eccezione dell'articolo 2652 e cosa chiedere al notaio."
     }
   ]
 }
