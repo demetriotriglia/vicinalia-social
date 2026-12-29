@@ -926,6 +926,30 @@
       "titolo": "Comprare una casa che il venditore ha ricevuto in donazione",
       "titolo_google": "Comprare una casa donata: cosa cambia con la legge 182/2025",
       "descrizione": "Con la legge 182/2025 la riduzione della donazione non pregiudica chi compra dal donatario: l'eccezione dell'articolo 2652 e cosa chiedere al notaio."
+    },
+    {
+      "slug": "cortina-gradi-giorno-riscaldamento",
+      "data": "2026-12-30 16:00",
+      "rubrica": "Il comune della settimana",
+      "testo": "Nella tabella di legge dei gradi giorno, Cortina d'Ampezzo ne ha 4.433, quasi il doppio dei 2.345 di Venezia, nella stessa regione.\n\nI gradi giorno si ottengono sommando, per ogni giorno del periodo di riscaldamento, quanto la temperatura media esterna resta sotto i 20 °C (DPR 412/1993, articolo 1, lettera z). Più gradi giorno vogliono dire inverni più freddi e, a parità di casa, più spesa per scaldarla.\n\nSopra i 3.000 gradi giorno un comune è in zona climatica F (articolo 2). In zona F il riscaldamento non ha limiti di periodo né di ore (DPR 74/2013, articolo 4, comma 2), mentre a Venezia, in zona E, si può accendere tra il 15 ottobre e il 15 aprile, al massimo 14 ore al giorno.\n\nSe compri casa a Cortina, chiedi al venditore l'attestato di prestazione energetica (APE) e le bollette dell'ultimo inverno. In condominio con l'impianto centralizzato chiedi all'amministratore quanto è costato il riscaldamento negli ultimi anni e come si divide la spesa.\n\nLa tabella dà un solo valore per tutto il comune e riporta l'altezza della casa comunale, 1.211 metri: una casa molto più in alto può avere inverni più freddi.\n\nZona climatica e gradi giorno li trovi nella pagina del comune e nel nostro report, nella parte su redditi e clima.",
+      "fonti": [
+        "Vicinalia, pagine dei comuni di Cortina d'Ampezzo e Venezia e pagina \"Redditi e clima del comune\", lette il 29 dicembre 2026",
+        "DPR 26 agosto 1993, n. 412, articolo 1, lettera z, e articolo 2, testo vigente letto su Normattiva il 29 dicembre 2026",
+        "DPR 16 aprile 2013, n. 74, articolo 4, comma 2, testo vigente letto su Normattiva il 29 dicembre 2026"
+      ],
+      "immagine": "sito/2026-12-30-cortina-gradi-giorno.jpg",
+      "alt": "Schema su fondo azzurro ghiaccio: due riquadri con 2.345 gradi giorno per Venezia, zona climatica E, e 4.433 per Cortina d'Ampezzo, zona F; sotto la scala delle zone climatiche da A a F con le soglie di legge e le due città segnate; in fondo i limiti di accensione del riscaldamento per le zone E e F.",
+      "collegamenti": {
+        "comuni": [
+          "025016",
+          "027042"
+        ],
+        "glossario": [],
+        "guide": []
+      },
+      "titolo": "Cortina d'Ampezzo ha quasi il doppio dei gradi giorno di Venezia",
+      "titolo_google": "Gradi giorno a Cortina: zona F e spesa per scaldare casa",
+      "descrizione": "Cortina d'Ampezzo ha 4.433 gradi giorno ed è in zona climatica F, senza limiti di accensione: cosa significa e cosa chiedere se compri casa."
     }
   ]
 }
