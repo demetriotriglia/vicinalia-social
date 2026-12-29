@@ -29,6 +29,18 @@
         "comuni": [],
         "glossario": [],
         "guide": []
+      },
+      "en": {
+        "slug": "wildfire-land-building-ban-italy",
+        "data": "2026-12-15 12:10",
+        "titolo": "Home near woodland in Italy: how a past fire limits the land",
+        "descrizione": "After a wildfire Italian law blocks changes of use for 15 years and new buildings for 10. What to ask the town hall if you are buying near woodland.",
+        "testo": "Looking at a home near woodland in Italy? A fire from years ago can still limit what you can do with the land.\n\nWhen woods or pastures burn, Italian law puts a restriction on them. For 15 years the land cannot change use. For the first 10 years no new buildings are allowed, except those already in the town plan before the fire.\n\nFor those 15 years every sale deed for land or buildings in the burnt area must mention the restriction, or the deed can be void.\n\nEvery municipality keeps a register of burnt areas and must update it each year. If you are buying on a hillside or at the edge of a wood, ask the town hall for it.\n\nOur report tells you whether the ground around the address has burnt, in which year and how far away, from Copernicus satellite data.",
+        "fonti": [
+          "Law 353 of 21 November 2000, article 10."
+        ],
+        "immagine": "sito/2026-10-15-aree-percorse-dal-fuoco-en.jpg",
+        "alt": "A wildfire can block building for years: 15 years with no change of use on burnt woodland and pasture, no new buildings for the first 10. Check homes near woods, ask the town hall for its register of burnt areas, a deed missing the clause can be void."
       }
     },
     {
@@ -75,6 +87,18 @@
         "comuni": [],
         "glossario": [],
         "guide": []
+      },
+      "en": {
+        "slug": "unpaid-service-charges-italy",
+        "data": "2026-12-15 12:11",
+        "titolo": "Unpaid service charges in Italy: when the buyer pays",
+        "descrizione": "The seller's unpaid charges for this year and last year can be claimed from the new owner. The statement to ask for, and who has to request it.",
+        "testo": "Buying a flat in Italy? The service charges the seller left unpaid can be claimed from you after completion.\n\nUnder article 63 of the implementing provisions of the Italian Civil Code, the new owner is jointly liable with the old one for the charges of the current year and the previous one. Jointly means the condominium can ask either of you for the whole amount.\n\nThere is a document that tells you in advance. The building manager (amministratore) must give any owner who asks a statement of payments and of pending disputes. Until completion the owner is still the seller, so ask the seller to request it and show you the answer.\n\nAfter completion there is one more step: the seller stays liable for charges until the manager receives a certified copy of the deed (rogito).\n\nIn the Vicinalia report this is one of the questions for the building manager, next to approved extraordinary works and the minutes of recent meetings.",
+        "fonti": [
+          "Implementing provisions of the Italian Civil Code, article 63."
+        ],
+        "immagine": "sito/2026-10-20-spese-condominiali-rogito-en.jpg",
+        "alt": "The seller's unpaid service charges can become yours: the current year and the previous one can be claimed from buyer or seller. Ask the building manager for a statement of payments before the preliminary contract."
       }
     },
     {
@@ -155,6 +179,18 @@
         "comuni": [],
         "glossario": [],
         "guide": []
+      },
+      "en": {
+        "slug": "buying-home-with-tenant-italy",
+        "data": "2026-12-15 12:12",
+        "titolo": "Buying a home in Italy with a tenant: the lease still counts",
+        "descrizione": "When the buyer has to honour a lease signed before the sale, the nine-year limit, and what to put in the preliminary contract if you want the home vacant.",
+        "testo": "Buying a home in Italy with a tenant living in it? If the lease has a certain date before the sale, you have to honour it after completion.\n\nThat is article 1599 of the Italian Civil Code. For a lease signed without a notary, the date usually becomes certain on the day the lease was registered.\n\nThere is a limit for long leases. If the lease is not recorded in the property registers, you must honour it for nine years at most from its start, even if the contract runs longer.\n\nBefore the preliminary contract (compromesso), ask the seller whether the home will be vacant on completion. If it is let, ask to see the lease and check the registration date and the end date. If the seller promises vacant possession, have a precise date written into the preliminary contract.\n\nIn the Vicinalia report it is one of the questions for the seller, with the reason to ask it and a box to tick when you get the answer.",
+        "fonti": [
+          "Italian Civil Code, article 1599, first and third paragraphs, and article 2704, first paragraph; text in force read on Normattiva on 26 October 2026."
+        ],
+        "immagine": "sito/2026-10-27-casa-affittata-rogito-en.jpg",
+        "alt": "Buying a flat with a tenant inside: up to 9 years for a lease not recorded in the property registers. Ask if it will be vacant, check the lease dates, put the vacant possession date in the preliminary contract."
       }
     },
     {
@@ -203,6 +239,18 @@
         "comuni": [],
         "glossario": [],
         "guide": []
+      },
+      "en": {
+        "slug": "cadastral-floor-plan-sale-deed-italy",
+        "data": "2026-12-15 12:13",
+        "titolo": "Cadastral floor plan in Italy: it must match the home",
+        "descrizione": "Without a statement that the registered floor plan matches the home, an Italian sale is void. Who can download the plan, and when to compare it.",
+        "testo": "In an Italian sale deed the seller declares that the land registry data and the registered floor plan match the home as it is. Without that statement the sale is void.\n\nThe rule is in Law 52/1985, article 29, paragraph 1-bis, and has applied since 1 July 2010. A qualified surveyor can certify it instead of the seller.\n\nAn enclosed veranda or an extra room that the plan does not show must be updated at the land registry before completion.\n\nSo ask the seller for the cadastral floor plan (planimetria catastale) early, before the preliminary contract. Only people with rights over the property can download it, free online with an Italian digital identity, or through a surveyor or agency with a proxy. Your own surveyor then compares it with the home.\n\nThe plan shows how the home is registered. Whether past works were authorised is a separate check, in the building files kept by the town hall.\n\nOur report lists each official document, who can request it, the cost and where to ask, with the plot's sheet and parcel numbers.",
+        "fonti": [
+          "Law 52 of 27 February 1985, article 29, paragraph 1-bis; text in force read on Normattiva on 29 October 2026."
+        ],
+        "immagine": "sito/2026-10-30-planimetria-catastale-rogito-en.jpg",
+        "alt": "The floor plan must match the home: ask for the cadastral floor plan early, compare it with the home, and check planning separately at the town hall."
       }
     },
     {
@@ -315,6 +363,18 @@
         "comuni": [],
         "glossario": [],
         "guide": []
+      },
+      "en": {
+        "slug": "energy-certificate-sale-deed-italy",
+        "data": "2026-12-15 12:14",
+        "titolo": "Energy certificate in Italy: the buyer can be fined too",
+        "descrizione": "If the deed lacks the clause on the energy certificate or a copy of it, buyer and seller share a fine of 3,000 to 18,000 euro. What to check first.",
+        "testo": "Buying a home in Italy? The energy performance certificate (APE) is your business too.\n\nIf the sale deed lacks the clause on the certificate or a copy of it attached, the fine is between 3,000 and 18,000 euro, and buyer and seller pay it in equal parts. That is Legislative Decree 192/2005, article 6.\n\nThe seller must make the certificate available when negotiations start and hand it over at the end. You can see the energy class even earlier: Italian property listings must show it.\n\nWhen you have the certificate, check the date. It is valid for up to ten years, but expires sooner if a required heating system check was missed. The boiler logbooks are attached to it: ask for them and look at the dates of the checks.\n\nOur report shows how many flat certificates exist at the address, the most common class in the building and within 300 metres, so you can compare it with the seller's.",
+        "fonti": [
+          "Legislative Decree 192 of 19 August 2005, article 6, paragraphs 2, 3, 5 and 8; text in force read on Normattiva on 9 November 2026."
+        ],
+        "immagine": "sito/2026-11-10-attestato-energetico-rogito-en.jpg",
+        "alt": "The energy certificate is the buyer's business too: a fine of 3,000 to 18,000 euro shared by seller and buyer if the deed lacks the clause or the copy. Shown at the start, check the date, ask for the boiler logbooks."
       }
     },
     {
@@ -363,6 +423,18 @@
         "comuni": [],
         "glossario": [],
         "guide": []
+      },
+      "en": {
+        "slug": "radon-in-italian-homes",
+        "data": "2026-12-15 12:15",
+        "titolo": "Radon in Italian homes: the legal levels and how to measure",
+        "descrizione": "The reference level is 300 becquerel per cubic metre, 200 for homes built after 2024. Where radon builds up and what to ask about a ground-floor home.",
+        "testo": "Radon in Italian homes: the law sets a reference level of 300 becquerel per cubic metre of air, as a yearly average. For homes built after 31 December 2024 it is 200.\n\nThat is Legislative Decree 101/2020, article 12. Radon is a natural radioactive gas that rises from the ground and builds up indoors, above all on ground floors and in basements.\n\nThe amount changes a lot from one building to the next. To know how much there is in the home you are looking at, you have to measure it, with detectors left in the rooms for a year.\n\nItalian regions must map priority areas, where the level is expected to be exceeded in many buildings, and publish them in the Official Gazette.\n\nIf you are buying a ground floor or a home with basement rooms in a priority area, ask the seller whether radon was ever measured. If not, you can measure it during your first year in the home.\n\nOur report shows whether the town is a priority area, with the act that set it.",
+        "fonti": [
+          "Legislative Decree 101 of 31 July 2020, articles 11 and 12; read on Normattiva on 12 November 2026."
+        ],
+        "immagine": "sito/2026-11-13-radon-livello-di-riferimento-en.jpg",
+        "alt": "Radon reference level in Italian homes: 300 Bq per cubic metre as an annual average, 200 for homes built after 31 December 2024. Priority areas, measure it for a year, ask the seller."
       }
     },
     {
@@ -427,6 +499,19 @@
         "comuni": [],
         "glossario": [],
         "guide": []
+      },
+      "en": {
+        "slug": "does-it-flood-here-italy",
+        "data": "2026-12-15 12:18",
+        "titolo": "Does it flood here? How to check a home in Italy",
+        "titolo_google": "Flood risk for a home in Italy: check before you offer",
+        "descrizione": "Classes P3, P2 and P1 say how often water reaches a spot. What they mean for a flat or a basement, and what to ask the seller and the building manager.",
+        "testo": "Does it flood here? In Italy you can check before you make an offer.\n\nISPRA, the national environment agency, maps flood-prone areas in three classes. In P3, water reaches the area on average once every 20 to 50 years. In P2, once every 100 to 200 years. In P1, only with rare or extreme events. The areas sit inside each other, so a home only in P1 is outside the two most exposed ones.\n\nThe class tells you how likely water is to reach that spot. In the same P3 building, a third-floor flat and a basement below street level share the class but face very different damage.\n\nBefore the viewing, ask the seller whether the flat, cellar or garage has ever flooded and how it was repaired. Ask the building manager (amministratore) whether the condominium has made water damage claims and whether its insurance covers floods.\n\nOur report gives the flood class of the plot, how much of it is affected and the flood areas within 100 metres, with source and date.",
+        "fonti": [
+          "ISPRA, national map of flood hazard areas, version 5.0 (2020), IdroGEO platform, CC BY-SA 4.0; read on the Vicinalia flood zone page on 18 November 2026."
+        ],
+        "immagine": "sito/2026-11-19-qui-si-allaga-en.jpg",
+        "alt": "Does it flood here? Three nested classes on Italy's national flood map: P1 rare or extreme events, P2 on average once every 100-200 years, P3 once every 20-50 years. A building in section: third floor above the street and basement below it, same class P3, very different damage."
       }
     },
     {
@@ -475,6 +560,18 @@
         "comuni": [],
         "glossario": [],
         "guide": []
+      },
+      "en": {
+        "slug": "register-preliminary-contract-italy",
+        "data": "2026-12-15 12:16",
+        "titolo": "Preliminary contract in Italy: why have it registered",
+        "descrizione": "A registered preliminary contract protects you from mortgages and sales registered against the seller later. It takes a notary and has a time limit.",
+        "testo": "About to sign the preliminary contract (compromesso) on a home in Italy? You can have it recorded in the property registers.\n\nIf it is recorded, your final deed, once registered, prevails over a mortgage or a sale to someone else registered against the seller after the preliminary contract. That is article 2645-bis of the Italian Civil Code.\n\nTo be recorded, the preliminary contract must be a notarial deed or a private deed with signatures authenticated by a notary. So ask the notary before you sign.\n\nThe protection has a time limit. It lapses if the final deed is not registered within one year of the completion date agreed, and in any case within three years of recording the preliminary contract.\n\nIn our report the question is already written in the list for the notary, together with how your deposit is protected.",
+        "fonti": [
+          "Italian Civil Code, article 2645-bis, paragraphs 1, 2 and 3; text in force read on Normattiva on 23 November 2026."
+        ],
+        "immagine": "sito/2026-11-24-preliminare-trascritto-en.jpg",
+        "alt": "Register the preliminary contract: it protects the buyer against later mortgages or sales, needs a notary, and lapses after one year from the agreed date and three years at most."
       }
     },
     {
@@ -718,7 +815,20 @@
       },
       "titolo": "Mutuo finito di pagare: l'ipoteca si estingue da sola",
       "titolo_google": "Mutuo estinto: l'ipoteca si estingue da sola",
-      "descrizione": "Finito il mutuo, la banca ha trenta giorni per avvisare il conservatore, che cancella l'ipoteca d'ufficio, senza notaio e senza spese. Cosa dice la legge."
+      "descrizione": "Finito il mutuo, la banca ha trenta giorni per avvisare il conservatore, che cancella l'ipoteca d'ufficio, senza notaio e senza spese. Cosa dice la legge.",
+      "en": {
+        "slug": "seller-mortgage-paid-off-italy",
+        "data": "2026-12-15 12:17",
+        "titolo": "Seller's mortgage paid off in Italy: the charge ends by itself",
+        "titolo_google": "Mortgage paid off in Italy: how the charge is cancelled",
+        "descrizione": "Once the debt is closed the bank has 30 days to notify the registry, which cancels the charge at no cost. The receipt to ask the seller for.",
+        "testo": "Buying a home in Italy where the seller has just paid off the mortgage? The mortgage charge ends by itself on the day the debt is closed.\n\nThat is article 40-bis of the Italian Consolidated Banking Act. Within 30 days the bank notifies the land registry, which cancels the charge. No notary is needed and the seller pays nothing. The bank can stop the cancellation only by giving a justified reason within the same 30 days.\n\nThe bank also gives the seller a receipt with the date the loan was paid off. If the registers still show the mortgage, ask the seller for that receipt first.\n\nIn our report it is one of the questions for the notary: are there mortgages, seizures or other charges on the property, and how and when will they be cancelled? The notary checks the registers before the deed.",
+        "fonti": [
+          "Legislative Decree 385 of 1 September 1993 (Consolidated Banking Act), article 40-bis; text in force read on Normattiva on 14 December 2026."
+        ],
+        "immagine": "sito/2026-12-15-ipoteca-mutuo-estinto-en.jpg",
+        "alt": "Mortgage paid off: the charge goes by itself. 30 days for the bank to notify the land registry, which cancels it at no cost. No notary needed, ask for the receipt, ask the notary to check the registers."
+      }
     },
     {
       "slug": "catania-suolo-2025",
@@ -758,7 +868,19 @@
       },
       "titolo": "Marche: nel report i vincoli di paesaggio dell'articolo 142",
       "titolo_google": "Vincolo paesaggistico 300 metri dal mare: Marche",
-      "descrizione": "La fascia di 300 metri dal mare e dai laghi, i fiumi e le montagne sopra i 1.200 metri: cosa dice l'articolo 142 e cosa chiedere al Comune."
+      "descrizione": "La fascia di 300 metri dal mare e dai laghi, i fiumi e le montagne sopra i 1.200 metri: cosa dice l'articolo 142 e cosa chiedere al Comune.",
+      "en": {
+        "slug": "landscape-permit-300-metres-sea-italy",
+        "data": "2026-12-17 17:00",
+        "titolo": "Within 300 metres of the sea in Italy: the landscape permit",
+        "descrizione": "Strips along the sea, lakes and listed rivers, and high mountains, are protected. When work on a house needs a permit, and what we show for Le Marche.",
+        "testo": "For a home in Le Marche, Italy, our report tells you whether the area falls inside a landscape protection area under article 142 of Italian law, which letter of the article applies, and how far away the nearest protected area is. The data comes from the SITAP map of Italy's Ministry of Culture.\n\nThe rule applies across Italy. Legislative Decree 42/2004, article 142, paragraph 1, letters a, b, c and d, protects a 300 metre strip from the shore of the sea and of lakes, 150 metres from each bank of rivers and streams on the official list of public waters, and, in the Apennines, mountains above 1,200 metres.\n\nParagraph 2 leaves out areas that, on 6 September 1985, were zone A or B in the town plan. The town hall's planning office (ufficio tecnico) can tell you how the area was classified on that date.\n\nInside a protected area, work that changes how the outside of the house looks needs a landscape permit (autorizzazione paesaggistica) before it starts. If you would like to enclose a balcony, ask the planning office about the 1985 zoning and check the report as well.",
+        "fonti": [
+          "Legislative Decree 42/2004, article 142, read on Normattiva on 15 December 2026; SITAP, Italian Ministry of Culture."
+        ],
+        "immagine": "sito/2026-12-17-vincoli-marche-en.jpg",
+        "alt": "A hatched 300 metre strip between the sea and the houses, with three red houses inside it: a protected area under Legislative Decree 42/2004, article 142(1)(a). Below, the other strips: 300 metres around lakes, 150 metres from each bank of listed rivers, mountains above 1,200 metres in the Apennines. The law leaves out areas that were zone A or B in the town plan in 1985."
+      }
     },
     {
       "slug": "prelazione-agraria-terreni",
@@ -777,7 +899,19 @@
       },
       "titolo": "Prelazione agraria: chi coltiva il terreno in affitto può comprarlo al posto tuo",
       "titolo_google": "Prelazione agraria: chi ha diritto, 30 giorni e riscatto",
-      "descrizione": "Chi ha diritto di prelazione su un terreno agricolo, come va notificata la vendita, quando scatta il riscatto entro un anno e quali terreni sono esclusi."
+      "descrizione": "Chi ha diritto di prelazione su un terreno agricolo, come va notificata la vendita, quando scatta il riscatto entro un anno e quali terreni sono esclusi.",
+      "en": {
+        "slug": "farmer-right-of-first-refusal-italy",
+        "data": "2026-12-18 09:00",
+        "titolo": "Buying farmland in Italy: when a farmer can take your place",
+        "descrizione": "A tenant farmer who was not told about the sale can claim the land within a year. Who holds the right of first refusal, and the 30 days to decide.",
+        "testo": "If you buy farmland in Italy that a farmer has rented and worked directly for at least two years, and the seller did not formally notify that tenant of the sale, the tenant can claim the land from you within one year of the sale being registered. The law excludes land that the town plan sets aside for building, industry or tourism.\n\nThis is the farmer's right of first refusal (prelazione agraria), set by article 8, paragraph 1, of Italian Law 590/1965, with the two year minimum set by Law 817/1971, article 7. The tenant can buy on the same terms as you, if they meet the legal requirements. If there is no tenant, the right passes to a farmer who owns adjoining land and, since 2016, to a neighbouring professional farming business (imprenditore agricolo professionale).\n\nThe seller must send the farmer who holds the right the preliminary contract, with the price and your name, by registered letter. The farmer then has 30 days to decide.\n\nThe exclusion applies even if the town plan has not yet been approved. The town hall's zoning certificate (certificato di destinazione urbanistica) shows what the plan allows on the plot.\n\nOur land report lists who farms the plot today, even on a verbal agreement, among the questions for the seller, and the right of first refusal among the questions for the notary.",
+        "fonti": [
+          "Law 590/1965, article 8, paragraphs 1, 2, 4 and 5; Law 817/1971, article 7, paragraphs 1 and 2; read on Normattiva on 17 December 2026. Vicinalia land page, read on 17 December 2026."
+        ],
+        "immagine": "sito/2026-12-18-prelazione-agraria-en.jpg",
+        "alt": "Top-down diagram of fields: the plot for sale in the middle, farmed by the tenant, with neighbouring plots around it. Below: 30 days to decide, 1 year to claim the land if no notice was sent."
+      }
     },
     {
       "slug": "erosione-costa-rimini",
@@ -796,7 +930,19 @@
       },
       "titolo": "Casa al mare: come si è mossa la riva tra il 2006 e il 2020",
       "titolo_google": "Erosione della costa: come capirlo prima di comprare casa",
-      "descrizione": "Distanza dal mare, tendenza della riva più vicina e opere di difesa: cosa dice il report per una casa sulla costa, con l'esempio di Rimini."
+      "descrizione": "Distanza dal mare, tendenza della riva più vicina e opere di difesa: cosa dice il report per una casa sulla costa, con l'esempio di Rimini.",
+      "en": {
+        "slug": "home-by-the-sea-coastal-erosion-italy",
+        "data": "2026-12-21 17:00",
+        "titolo": "Home by the sea in Italy: how far the shoreline has moved",
+        "descrizione": "In Rimini the nearest shoreline moved back by more than 5 metres between 2006 and 2020. How our report reads the coast around an address in Italy.",
+        "testo": "In Rimini, on via Castagnevizza, the sea is about 410 metres away, and the nearest stretch of natural shoreline moved back by more than 5 metres between 2006 and 2020. Within one kilometre of the nearest point on the coast, 40% of the natural shoreline moved forward and 36% stayed stable.\n\nThose are two of the lines our report writes for a home near the sea in Italy.\n\nThe data comes from the 2020 coastline of ISPRA, Italy's national environmental agency. It splits the 14,858 km of Italian coast into 99,229 stretches, drawn from aerial photos taken between 2017 and 2020. ISPRA classes a stretch as eroding if the shoreline moved back by more than 5 metres since 2006, advancing if it moved forward by more than 5 metres, and stable if it moved less than that.\n\nThe report measures the distance from the address to the coast and looks at the natural shoreline, beaches and cliffs, leaving ports and sea defences aside. It shows the trend of the nearest stretch, how the natural coast within one kilometre of the nearest coastal point is split, and which sea defences are in that stretch, such as breakwaters and groynes. When the nearest stretch is eroding and lies less than a kilometre from the home, the report flags it as something to consider.\n\nIf you are looking at a home by the sea in Italy, this tells you whether the nearest shoreline moved back between 2006 and 2020. Coastal restrictions and setbacks are set by the regional coastal plan and the town council (Comune).",
+        "fonti": [
+          "ISPRA, 2020 coastline, Portale Coste, CC BY 4.0 licence; Vicinalia, \"Distance from the sea and coastal erosion\" page, read on 20 December 2026."
+        ],
+        "immagine": "sito/2026-12-21-costa-erosione-en.jpg",
+        "alt": "Diagram, not to scale, of one kilometre of coast in Rimini: the nearest stretch of shoreline is eroding and the home is about 410 metres away. Below: 40% moved forward, 36% stable, 24% eroding or no data. Source ISPRA, 2020 coastline."
+      }
     },
     {
       "slug": "microzonazione-sismica",
@@ -817,7 +963,19 @@
       },
       "titolo": "Microzonazione sismica: come trema il terreno sotto casa",
       "titolo_google": "Microzonazione sismica: cos'è e cosa dice su una casa",
-      "descrizione": "Cos'è la microzonazione sismica, come distingue zone stabili, che amplificano e instabili, e cosa dice il fattore di amplificazione su una casa."
+      "descrizione": "Cos'è la microzonazione sismica, come distingue zone stabili, che amplificano e instabili, e cosa dice il fattore di amplificazione su una casa.",
+      "en": {
+        "slug": "seismic-microzonation-italy",
+        "data": "2026-12-22 09:00",
+        "titolo": "Seismic microzonation in Italy: how the ground shakes",
+        "descrizione": "Two homes in the same town share a seismic zone, but rock and sand shake differently. What a microzonation study measures and what the factor means.",
+        "testo": "Two homes in the same Italian town share the same seismic zone, even if one stands on rock and the other on sand and clay. A seismic microzonation study (microzonazione sismica) measures that difference, and can give different answers even for homes a few hundred metres apart.\n\nThis is a study carried out by the town council (Comune) that splits its area into small zones by how the ground responds to an earthquake. Peak ground acceleration (PGA) is worked out for rock, and above the rock there is almost always something else: sand, clay, made ground, slopes. The studies are collected by Italy's Civil Protection Department and published by the CNR, the national research council, on the WebMS portal.\n\nThe study separates stable zones, stable zones where shaking is amplified, and unstable zones, where the ground can slide, liquefy or break along a fault. It is done in levels. Level 1 maps zones by type of ground; levels 2 and 3 add surveys and give the amplification factor, which is how many times the ground at that spot multiplies the shaking compared with rock. A factor of 1.5 means the shaking there is one and a half times that on rock.\n\nOur report shows the town's study in the section \"How the ground under the house shakes\", with the factor, the level of the study and any instability flagged on the plot and nearby.",
+        "fonti": [
+          "Vicinalia glossary, \"Microzonazione sismica\", read on 21 December 2026; seismic microzonation studies of the Civil Protection Department published by CNR-IGAG on webms.it, CC BY 4.0 licence."
+        ],
+        "immagine": "sito/2026-12-22-microzonazione-en.jpg",
+        "alt": "Cross-section diagram, not to scale: a house on rock with a small wave and a house on sand and clay with a large wave, because the ground can amplify shaking. Below, the three types of zone: stable, stable with amplification, unstable."
+      }
     },
     {
       "slug": "bolzano-libro-fondiario",
@@ -839,7 +997,20 @@
       },
       "titolo": "A Bolzano la casa diventa tua con l'iscrizione nel libro fondiario",
       "titolo_google": "Libro fondiario a Bolzano: quando diventi proprietario",
-      "descrizione": "A Bolzano la proprietà di una casa passa con l'iscrizione nel libro fondiario: cosa dice il R.D. 499/1929 e cosa chiedere al notaio."
+      "descrizione": "A Bolzano la proprietà di una casa passa con l'iscrizione nel libro fondiario: cosa dice il R.D. 499/1929 e cosa chiedere al notaio.",
+      "en": {
+        "slug": "land-book-bolzano-south-tyrol",
+        "data": "2026-12-23 16:00",
+        "titolo": "In Bolzano you own the home once it is entered in the land book",
+        "titolo_google": "Buying a home in Bolzano: how the land book works",
+        "descrizione": "In South Tyrol ownership passes with the entry in the land book, ordered by a judge. What to ask the notary on the day you sign the deed.",
+        "testo": "In Bolzano, in South Tyrol, you become the owner of a home when your right is entered in the land book (libro fondiario), the public property register used there.\n\nThis comes from article 2 of Royal Decree 499 of 1929, still in force, which on this point changes the rule of the Italian Civil Code: ownership and other property rights over land and buildings, when they pass by contract, are acquired only by entry in the land book. The same applies to changing or ending those rights.\n\nThe entry is ordered by the land book judge (giudice tavolare), who first checks that nothing in the land book stands in the way and that the documents meet the legal requirements (article 94 of the general land book law attached to the decree).\n\nIf you buy in Bolzano, the rights and charges on the property are recorded in its land book entry (partita tavolare). On the day you sign the deed with the notary (rogito), ask when the application for entry will be filed. The timing of the application matters, because the rank of the entry, meaning its priority over other entries on the same property, depends on the order number the land book office gives the application (article 29), and the judge decides on the basis of the state of the land book at the moment the application was filed (article 93).\n\nOur Bolzano page explains this in its land registry section: the land book system applies here.",
+        "fonti": [
+          "Royal Decree 499 of 28 March 1929, art. 2, and the attached general land book law, arts. 29, 93 and 94, current text read on Normattiva on 22 December 2026; Vicinalia, Bolzano page, read on 22 December 2026."
+        ],
+        "immagine": "sito/2026-12-23-bolzano-libro-fondiario-en.jpg",
+        "alt": "Diagram on a dark green background with mountains: an open land book showing the land book entry and an Entered stamp by order of the land book judge, with three steps: deed, application with an order number, entry that makes you the owner."
+      }
     },
     {
       "slug": "collegamento-gestionale",
@@ -859,7 +1030,20 @@
       },
       "titolo": "Il pulsante nel gestionale che apre la zona dell'immobile",
       "titolo_google": "Gestionale immobiliare: un pulsante per analizzare la zona",
-      "descrizione": "Un collegamento con l'indirizzo della scheda apre su Vicinalia il lotto, foglio e particella e l'indice di vivibilità, senza riscrivere nulla."
+      "descrizione": "Un collegamento con l'indirizzo della scheda apre su Vicinalia il lotto, foglio e particella e l'indice di vivibilità, senza riscrivere nulla.",
+      "en": {
+        "slug": "open-property-area-from-agency-software",
+        "data": "2026-12-24 17:00",
+        "titolo": "The area around a listing, one click from your agency software",
+        "titolo_google": "Link agency software to property data in Italy",
+        "descrizione": "A link that carries the address opens the plot on the map, sheet and parcel, and the liveability index. The three ways to build it, with an example.",
+        "testo": "If every property record in your agency software already holds the address, one button can open the area around that property on Vicinalia without you typing anything again. The button is a link that carries the record's address.\n\nWhoever opens it lands on the property page with the search already done. They see the plot on the Italian cadastral map, the cadastral sheet and parcel (foglio e particella), and the liveability index of the area from 0 to 100, free for any address. From there, if you need it, you create the full report.\n\nThe link accepts three ways of pointing to the property. The first is the address. If the listing comes with cadastral data, you use the municipality's six-digit Istat code with sheet and parcel, plus the section where the municipality has one. If all you have is the point on the map, latitude and longitude are enough.\n\nFor a plot of land you add tipo=terreno, and the page starts from the land summary with area, slope and elevation.\n\nAsk whoever builds your software for one line of HTML, ready to copy from [our integrations page](/en/professionals/integrations). Spaces and commas in the address must be URL-encoded, which any programming language does for you. There is nothing to connect.\n\nYou can put the same link in an email: whoever receives it opens the property page with one click.\n\nTo try it we opened the sample link for Via Dante 7 in Milan: the page shows the plot on sheet 387, parcel 116, with its liveability index.",
+        "fonti": [
+          "Vicinalia, page \"Integrations: the report inside your software and your website\", read on 23 December 2026; property page opened with the sample link on 23 December 2026."
+        ],
+        "immagine": "sito/2026-12-24-collegamento-gestionale-en.jpg",
+        "alt": "Diagram on a pale blue grey background: a property record in agency software with the address field highlighted and a Check the area button, an arrow to the Vicinalia property page with the plot on the map and the liveability index, and the three ways to build the link: address, cadastral data, coordinates."
+      }
     },
     {
       "slug": "cdu-terreno-atto",
@@ -881,7 +1065,19 @@
       },
       "titolo": "Vendita di un terreno: senza CDU allegato l'atto è nullo",
       "titolo_google": "CDU nella vendita di un terreno: quando serve e quando no",
-      "descrizione": "Il DPR 380/2001 vuole il certificato di destinazione urbanistica allegato all'atto di vendita di un terreno: eccezioni, tempi, validità e rimedi."
+      "descrizione": "Il DPR 380/2001 vuole il certificato di destinazione urbanistica allegato all'atto di vendita di un terreno: eccezioni, tempi, validità e rimedi.",
+      "en": {
+        "slug": "cdu-certificate-buying-land-italy",
+        "data": "2026-12-25 09:00",
+        "titolo": "Buying land in Italy: without the CDU the deed is void",
+        "descrizione": "The zoning certificate has to be attached to the deed. When it is needed, how long the council has to issue it, and how a deed without it can be fixed.",
+        "testo": "If you buy land in Italy, the deed of sale must have the town council's zoning certificate attached: the certificato di destinazione urbanistica, or CDU. Without it the deed is void and cannot be entered in the land registers.\n\nThis is set by article 30, paragraph 2, of Presidential Decree 380/2001, Italy's consolidated building code, for deeds between living persons that transfer or create rights over land. The CDU sets out what the town plan provides for those parcels: the zone, how much can be built and the constraints.\n\nThe certificate is not needed when the land belongs to a building recorded in the urban land registry (catasto) and the whole area that goes with it is under 5,000 square metres.\n\nUnder paragraph 3 the council must issue it within 30 days of the request. It is valid for one year, as long as the seller declares that the plan has not changed in the meantime. If the council does not reply in time, paragraph 4 lets the seller replace it with their own declaration: that they applied for it, and what the plan says the land is zoned for.\n\nIf a deed has already been signed without a CDU, paragraph 4-bis allows it to be confirmed later, even by just one of the parties. This takes a notarised deed with a certificate attached showing the rules in force on the day of the first deed.\n\nParagraph 10 leaves out divisions of an inheritance, gifts between spouses or relatives in the direct line, and wills, as well as deeds on mortgages and easements.\n\nYou request the CDU from the council's technical office, giving the cadastral sheet and parcels (foglio e particelle). With just the address, our property page shows the sheet and parcel for free.",
+        "fonti": [
+          "Presidential Decree 380 of 6 June 2001, article 30, paragraphs 2, 3, 4, 4-bis and 10, text in force read on Normattiva on 24 December 2026; Vicinalia glossary, \"Certificato di destinazione urbanistica (CDU)\", read on 24 December 2026."
+        ],
+        "immagine": "sito/2026-12-25-cdu-terreni-en.jpg",
+        "alt": "Diagram on a dark olive background: two deeds of sale side by side, the first with the CDU clipped to it and the label Registered, the second with no certificate and a red Void stamp; below, three boxes: 30 days to issue it, 1 year of validity, 5,000 square metres for land that goes with a building."
+      }
     },
     {
       "slug": "natura-2000-valutazione-incidenza",
@@ -901,7 +1097,19 @@
       },
       "titolo": "Casa in un sito Natura 2000: quando serve la VIncA",
       "titolo_google": "Natura 2000 e valutazione di incidenza: casa e lavori",
-      "descrizione": "Se la casa è in un sito Natura 2000, i lavori che possono incidere su habitat e specie passano dalla VIncA: la regola del DPR 357/1997 e il report."
+      "descrizione": "Se la casa è in un sito Natura 2000, i lavori che possono incidere su habitat e specie passano dalla VIncA: la regola del DPR 357/1997 e il report.",
+      "en": {
+        "slug": "natura-2000-home-works-italy",
+        "data": "2026-12-28 17:00",
+        "titolo": "Home in a Natura 2000 site in Italy: checks before any work",
+        "descrizione": "Work that could affect protected habitats goes through an assessment, the VIncA. Who checks it, the sixty days, and how our report finds the sites.",
+        "testo": "If the home you want to buy in Italy is inside a Natura 2000 site, any work that could affect protected habitats and species has to go through an appropriate assessment, known in Italy as valutazione di incidenza (VIncA).\n\nNatura 2000 is the European network of areas protected for their habitats, plants and animals. Italy has 2,649 sites in the end-2024 edition, published by the European Environment Agency in December 2025. They include special protection areas for wild birds (ZPS) and special areas of conservation for habitats and species (SIC or ZSC).\n\nThe rule is in Presidential Decree 357/1997. Under article 5, paragraph 3, whoever proposes work that could have a significant effect on the site submits a study for the assessment, and article 6 extends this to bird protection areas. The region, or autonomous province, decides how the study is submitted and who checks it (paragraph 5). If it has not set a deadline, the check is made within sixty days of receiving the study (paragraph 6).\n\nOur report has a section called \"Parks and protected natural areas\". It looks for Natura 2000 sites, and for parks and reserves on the Italian Environment Ministry's official list, that touch the plot or lie within 5 km. For each list it shows up to three areas, nearest first, with name, code, type and distance measured from the official boundaries. If the plot is inside an area, it also tells you how much of the plot is covered.\n\nWhen the home is inside an area or less than 500 metres away, the report explains what this means. In parks and reserves the plan and rules of the managing body apply, and they can limit new building, extensions and land use.",
+        "fonti": [
+          "Vicinalia, \"Parks and protected natural areas\" data page, read on 27 December 2026; Presidential Decree 357 of 8 September 1997, article 5, paragraphs 3, 5 and 6, and article 6, text in force read on Normattiva on 27 December 2026."
+        ],
+        "immagine": "sito/2026-12-28-natura-2000-en.jpg",
+        "alt": "Diagram on a pale sand pink background: a round map with a green hatched area, the Natura 2000 site, and a home inside it with a 500 metre circle; on the right three boxes: inside the site, within 500 metres, within 5 km; below, the number 2,649 Natura 2000 sites in Italy."
+      }
     },
     {
       "slug": "casa-donazione-legge-182-2025",
@@ -925,7 +1133,20 @@
       },
       "titolo": "Comprare una casa che il venditore ha ricevuto in donazione",
       "titolo_google": "Comprare una casa donata: cosa cambia con la legge 182/2025",
-      "descrizione": "Con la legge 182/2025 la riduzione della donazione non pregiudica chi compra dal donatario: l'eccezione dell'articolo 2652 e cosa chiedere al notaio."
+      "descrizione": "Con la legge 182/2025 la riduzione della donazione non pregiudica chi compra dal donatario: l'eccezione dell'articolo 2652 e cosa chiedere al notaio.",
+      "en": {
+        "slug": "buying-gifted-home-italy",
+        "data": "2026-12-29 09:00",
+        "titolo": "Buying a home in Italy that the seller received as a gift",
+        "titolo_google": "Buying a gifted home in Italy: the rule changed in 2025",
+        "descrizione": "Under Law 182/2025 heirs are paid in money and the buyer keeps the home, with one exception. The dates that count and what to ask the notary.",
+        "testo": "If the seller of the home you want to buy in Italy received it as a gift, the rule that made these purchases harder changed with Law 182/2025, in force since 18 December 2025.\n\nItalian law reserves a share of an estate for close family members, called legittimari. When a gift (donazione) eats into that share, they can ask a court to reduce it. Under the old wording they could also claim the property back from someone who had bought it from the person who received the gift. Article 44 of the new law says its aim is to make gifted property easier to sell and to use as security for a loan.\n\nToday article 563 of the Italian Civil Code says that reducing the gift does not affect the buyer. Instead, the person who received the gift pays the family members in money, up to their reserved share.\n\nThere is one exception, in article 2652, point 1: if the claim for reduction was registered before your purchase deed was, a court decision in its favour also applies to you.\n\nIf the giver died before 18 December 2025, the new rule applies from 18 June 2026. The exceptions are cases where, by that date, the family members served and registered a claim for reduction or a formal objection to the gift, and objections already registered under the old wording.\n\nBefore you sign the preliminary contract, ask the notary which deed the seller's ownership comes from, and whether any claim for reduction or objection is registered against it in the property registers.\n\nThe question on where ownership comes from is in the checklist in our report, sorted by who you should ask.",
+        "fonti": [
+          "Law 182 of 2 December 2025, article 44, paragraphs 1 and 2; Italian Civil Code, articles 563 and 2652, first paragraph, point 1, text in force; read on Normattiva on 28 December 2026. Vicinalia guides on questions to ask before buying and on property due diligence, read on 28 December 2026."
+        ],
+        "immagine": "sito/2026-12-29-casa-donazione-en.jpg",
+        "alt": "Diagram on a cream background: giver, recipient and you, linked by arrows labelled gift and sale; the family heirs ask to reduce the gift and receive money from the recipient, while the line towards the buyer is crossed out and a green shield sits next to you. Below, the exception under article 2652 and the dates 18/12/2025 and 18/06/2026."
+      }
     },
     {
       "slug": "cortina-gradi-giorno-riscaldamento",
@@ -949,7 +1170,20 @@
       },
       "titolo": "Cortina d'Ampezzo ha quasi il doppio dei gradi giorno di Venezia",
       "titolo_google": "Gradi giorno a Cortina: zona F e spesa per scaldare casa",
-      "descrizione": "Cortina d'Ampezzo ha 4.433 gradi giorno ed è in zona climatica F, senza limiti di accensione: cosa significa e cosa chiedere se compri casa."
+      "descrizione": "Cortina d'Ampezzo ha 4.433 gradi giorno ed è in zona climatica F, senza limiti di accensione: cosa significa e cosa chiedere se compri casa.",
+      "en": {
+        "slug": "heating-degree-days-cortina-venice",
+        "data": "2026-12-30 16:00",
+        "titolo": "Cortina has almost twice the heating degree days of Venice",
+        "titolo_google": "Heating in Italy: climate zones and degree days explained",
+        "descrizione": "Degree days tell you how cold a town is and how long the heating can run there. What to ask the seller and the building manager before you buy.",
+        "testo": "Cortina d'Ampezzo, a mountain town in Veneto's province of Belluno, has 4,433 heating degree days in Italy's official climate table, almost twice the 2,345 of Venice.\n\nHeating degree days (gradi giorno) add up, for each day of the heating season, how far the average outdoor temperature stays below 20 °C (Presidential Decree 412/1993, article 1). More degree days mean colder winters and, for the same home, a bigger heating bill.\n\nAbove 3,000 degree days a town is in climate zone F (article 2). In zone F there is no limit on when or for how many hours the heating can run (Presidential Decree 74/2013, article 4, paragraph 2). Venice is in zone E, where heating can run between 15 October and 15 April, for up to 14 hours a day.\n\nIf you are buying in Cortina, ask the seller for the energy performance certificate (APE) and for last winter's bills. In a block of flats with central heating, ask the building manager (amministratore) what heating has cost in recent years and how the cost is shared.\n\nThe table gives one figure for the whole town and lists the altitude of the town hall, 1,211 metres above sea level. A home much higher up can have colder winters.\n\nYou can find the climate zone and degree days on the town's page and in our report, in the section on income and climate.",
+        "fonti": [
+          "Vicinalia town pages for Cortina d'Ampezzo and Venice and the data page on income and climate, read on 29 December 2026; Presidential Decree 412 of 26 August 1993, articles 1 and 2; Presidential Decree 74 of 16 April 2013, article 4, paragraph 2; texts in force read on Normattiva on 29 December 2026."
+        ],
+        "immagine": "sito/2026-12-30-cortina-gradi-giorno-en.jpg",
+        "alt": "Diagram on an ice blue background: two boxes with 2,345 heating degree days for Venice, climate zone E, and 4,433 for Cortina d'Ampezzo, zone F; below, the scale of Italy's climate zones A to F with the legal thresholds and both towns marked; at the bottom, the heating limits for zones E and F."
+      }
     }
   ]
 }

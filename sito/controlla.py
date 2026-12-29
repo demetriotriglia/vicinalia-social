@@ -50,6 +50,25 @@ def problemi(post):
     return esito
 
 
+def problemi_inglese(en):
+    """Blocco "en": stesse misure, e un testo da pagina web, senza le parti che servono solo su Instagram."""
+    esito = problemi(en)
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", str(en.get("slug", ""))):
+        esito.append("slug mancante o non valido")
+    if not re.fullmatch(r"sito/[a-z0-9-]+\.jpg", str(en.get("immagine", ""))) or not (Path(__file__).parent.parent / en["immagine"]).is_file():
+        esito.append("immagine JPEG mancante in sito/")
+    testo = str(en.get("testo", ""))
+    if not testo.strip():
+        esito.append("manca il testo")
+    if re.search(r"link in bio|(?:^|\s)#[A-Za-z]|^Sources?:", testo, re.IGNORECASE | re.MULTILINE):
+        esito.append('nel testo restano "link in bio", hashtag o le fonti, che vanno nel campo "fonti"')
+    if re.search("[–—]", testo):
+        esito.append("trattino lungo nel testo")
+    if not en.get("alt") or not en.get("fonti"):
+        esito.append("mancano alt o fonti")
+    return esito
+
+
 def main():
     elenco = json.loads((Path(__file__).parent / "post.json").read_text(encoding="utf-8"))
     elenco = elenco["post"] if isinstance(elenco, dict) else elenco
@@ -59,13 +78,17 @@ def main():
         slug = post.get("slug", "?")
         if str(post.get("data", "")) >= DAL:
             errori += [f"{slug}: {p}" for p in problemi(post)]
-        for campo in ("titolo", "titolo_google", "descrizione"):
-            valore = una_riga(post.get(campo)).lower()
-            if not valore:
-                continue
-            if (campo, valore) in visti:
-                errori.append(f"{slug}: {campo} uguale a quello di {visti[(campo, valore)]}")
-            visti[(campo, valore)] = slug
+        inglese = post.get("en")
+        if inglese is not None:
+            errori += [f"{slug} (inglese): {p}" for p in problemi_inglese(inglese)]
+        for lingua, versione in (("it", post), ("en", inglese or {})):
+            for campo in ("titolo", "titolo_google", "descrizione", *(("slug",) if lingua == "en" else ())):
+                valore = una_riga(versione.get(campo)).lower()
+                if not valore:
+                    continue
+                if (lingua, campo, valore) in visti:
+                    errori.append(f"{slug} ({lingua}): {campo} uguale a quello di {visti[(lingua, campo, valore)]}")
+                visti[(lingua, campo, valore)] = slug
     if errori:
         print("Post che resterebbero fermi sul sito:")
         for riga in errori:
