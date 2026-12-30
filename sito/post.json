@@ -1184,6 +1184,39 @@
         "immagine": "sito/2026-12-30-cortina-gradi-giorno-en.jpg",
         "alt": "Diagram on an ice blue background: two boxes with 2,345 heating degree days for Venice, climate zone E, and 4,433 for Cortina d'Ampezzo, zone F; below, the scale of Italy's climate zones A to F with the legal thresholds and both towns marked; at the bottom, the heating limits for zones E and F."
       }
+    },
+    {
+      "slug": "widget-indice-vivibilita-annunci",
+      "data": "2026-12-31 17:00",
+      "rubrica": "Per chi lavora nel settore",
+      "testo": "Negli annunci sul sito della tua agenzia puoi mostrare l'indice di vivibilità della zona, un numero da 0 a 100 con la sua fascia e le fonti.\n\nÈ il widget compreso nei piani Pro e Studio. In Impostazioni, alla voce Widget, registri il dominio del sito e ricevi una chiave che funziona solo lì. Nella scheda dell'annuncio incolli un riquadro con l'indirizzo dell'immobile, oppure con latitudine e longitudine.\n\nIl riquadro esce anche in inglese: basta indicare la lingua, e così l'indice si legge anche negli annunci scritti per chi compra dall'estero.\n\nL'indice è una nostra misura e lo calcoliamo per tutte le zone con lo stesso metodo, pubblicato sul sito. Mette insieme otto parti, tra cui servizi a piedi, trasporti, verde, aria e rumore da ferrovia, grandi strade e aeroporti. Se frane, alluvioni o terremoti hanno esito critico, l'indice non supera 60, anche con ottimi servizi.\n\nIl numero nel widget è quello della sezione di censimento dell'indirizzo, l'area in cui l'Istat divide il territorio di ogni comune, in città spesso un isolato.\n\nChi legge l'annuncio trova così un dato sulla zona con la sua fonte, e chi vuole capire da cosa nasce il numero trova pesi e soglie nella pagina del metodo.\n\nIl codice da copiare e le altre integrazioni, il collegamento con l'indirizzo e le API, sono nella pagina Integrazioni.",
+      "fonti": [
+        "Vicinalia, pagine \"Integrazioni\", \"Professionisti\" e \"Indice di vivibilità\", lette il 30 dicembre 2026."
+      ],
+      "immagine": "sito/2026-12-31-widget-vivibilita.jpg",
+      "alt": "Pagina d'annuncio di un trilocale sul sito di un'agenzia, su fondo verde scuro: sotto la foto il riquadro del widget Vicinalia con l'indice di vivibilità della zona, un valore d'esempio di 94 su 100, vivibilità ottima, la barra delle fasce da scarsa a ottima, la riga della fonte e la scelta tra italiano e inglese; sotto, tre passi: registrare il dominio, ricevere la chiave, incollare il riquadro.",
+      "collegamenti": {
+        "comuni": [],
+        "glossario": [
+          "sezione-di-censimento"
+        ],
+        "guide": []
+      },
+      "titolo": "L'indice di vivibilità della zona dentro i tuoi annunci",
+      "titolo_google": "Widget per agenzie: indice di vivibilità negli annunci",
+      "descrizione": "Con i piani Pro e Studio l'agenzia mostra negli annunci del suo sito l'indice di vivibilità della zona, anche in inglese: come si attiva il widget.",
+      "en": {
+        "slug": "liveability-score-in-italian-property-listings",
+        "titolo": "The liveability score of the area, inside the listing",
+        "titolo_google": "Liveability score of an area in Italy, free by address",
+        "descrizione": "Type an address in Italy and see the liveability score of the area, from 0 to 100. Agencies can show it in their listings, in English as well.",
+        "testo": "Type any address in Italy on Vicinalia and you see, free, its liveability score: a number from 0 to 100 for the area around it, with its band.\n\nWe calculate it for every area with the same method, published on our site. It combines eight parts, including services within walking distance, public transport, green space, air quality and noise from railways, major roads and airports. If floods, landslides or earthquakes come out as critical, the score cannot go above 60, however good the services are.\n\nItalian estate agencies on our Pro or Studio plan can show this score inside their property listings, in a small box (a widget) on their own website. The box also comes in English, so it can appear in listings written for buyers abroad.\n\nIn the box, the score is the one of the census section of the address, the area into which Istat, Italy's statistics office, divides each municipality, often a single block in cities.\n\nTo check a home yourself, type its address on our liveability page. You will see the score, its band and the points for each of the eight parts, and the method page explains the weights and thresholds behind them.",
+        "fonti": [
+          "Vicinalia pages on integrations, on services for professionals and on the liveability index, and the free property page opened with a sample address, read on 30 December 2026."
+        ],
+        "immagine": "sito/2026-12-31-widget-vivibilita-en.jpg",
+        "alt": "Property listing page of a two bedroom flat on an agency website, on a dark green background: under the photo, the Vicinalia widget box with the liveability score of the area, an example value of 94 out of 100, excellent, the bar of bands from poor to excellent, the source line and the choice between Italian and English; below, three steps: type the address, see the score and its band, read the method."
+      }
     }
   ]
 }
