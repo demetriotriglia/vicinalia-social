@@ -1217,6 +1217,39 @@
         "immagine": "sito/2026-12-31-widget-vivibilita-en.jpg",
         "alt": "Property listing page of a two bedroom flat on an agency website, on a dark green background: under the photo, the Vicinalia widget box with the liveability score of the area, an example value of 94 out of 100, excellent, the bar of bands from poor to excellent, the source line and the choice between Italian and English; below, three steps: type the address, see the score and its band, read the method."
       }
+    },
+    {
+      "slug": "vizi-nascosti-casa-otto-giorni",
+      "data": "2027-01-01 09:00",
+      "rubrica": "Una regola poco conosciuta",
+      "testo": "Se dopo il rogito scopri un difetto nascosto della casa, per esempio un'infiltrazione nel soffitto che compare con le prime piogge, hai otto giorni dalla scoperta per denunciarlo al venditore. Lo stabilisce l'articolo 1495 del codice civile.\n\nIl venditore garantisce che la casa non abbia vizi che la rendono inadatta all'uso o ne riducono in modo apprezzabile il valore (articolo 1490). Quando la garanzia vale, puoi chiedere a tua scelta la risoluzione del contratto o la riduzione del prezzo (articolo 1492).\n\nGli otto giorni valgono salvo un termine diverso fissato dalle parti o dalla legge. La denuncia non serve se il venditore ha riconosciuto il vizio o l'ha nascosto. In ogni caso l'azione si prescrive in un anno dalla consegna.\n\nLa garanzia non copre i vizi che conoscevi quando hai firmato il contratto, e nemmeno quelli facilmente riconoscibili, a meno che il venditore abbia dichiarato la casa esente da vizi (articolo 1491). Un patto che esclude o limita la garanzia non ha effetto se il venditore ti ha taciuto i vizi in mala fede (articolo 1490).\n\nLa nostra guida suggerisce di chiedere al venditore se la casa, la cantina o il garage si sono mai allagati, e di far controllare strutture e impianti da un tecnico di fiducia. Lì trovi anche le domande per l'amministratore, con il motivo di ciascuna.",
+      "fonti": [
+        "codice civile, articoli 1490, 1491, 1492 e 1495, testo vigente letto su Normattiva il 31 dicembre 2026; Vicinalia, guida \"Domande da fare al venditore prima di comprare casa\", letta il 31 dicembre 2026."
+      ],
+      "immagine": "sito/2027-01-01-vizi-casa-otto-giorni.jpg",
+      "alt": "Schema su fondo rosa intonaco: un foglio di calendario con il numero 8 e la scritta giorni dalla scoperta, per denunciare il vizio al venditore; sotto una linea del tempo dalla consegna della casa alla scoperta del vizio, con il tratto rosso degli 8 giorni, fino a un anno, quando l'azione si prescrive; in fondo due riquadri: cosa puoi chiedere, risoluzione o riduzione del prezzo, e cosa non copre la garanzia.",
+      "collegamenti": {
+        "comuni": [],
+        "glossario": [],
+        "guide": [
+          "domande-da-fare-al-venditore-prima-di-comprare-casa"
+        ]
+      },
+      "titolo": "Un difetto nascosto della casa va denunciato entro 8 giorni",
+      "titolo_google": "Vizi nascosti della casa: entro quando denunciarli",
+      "descrizione": "Se dopo il rogito scopri un vizio nascosto della casa hai 8 giorni per denunciarlo al venditore e un anno dalla consegna: cosa dice il codice civile.",
+      "en": {
+        "slug": "hidden-defects-home-italy-eight-days",
+        "titolo": "A hidden defect in the home must be reported within 8 days",
+        "titolo_google": "Hidden defects after buying a home in Italy: the 8 day rule",
+        "descrizione": "Bought a home in Italy and found a hidden defect? You have 8 days from discovery to report it and one year from handover, under the Civil Code.",
+        "testo": "If you buy a home in Italy and later find a hidden defect, such as a leak in the ceiling that shows up with the first heavy rain, you have eight days from the discovery to report it to the seller. The rule is in article 1495 of the Italian Civil Code.\n\nThe seller guarantees that the home has no defects that make it unfit for use or noticeably reduce its value (article 1490). When the guarantee applies, you can choose to ask for the sale to be cancelled or for a lower price (article 1492).\n\nThe eight days apply unless the parties or the law set a different period. You do not need to report the defect if the seller has acknowledged it or concealed it. In any case, the claim expires one year after the home is handed over to you.\n\nThe guarantee does not cover defects you knew about when you signed, nor defects that were easy to spot, unless the seller declared the home free of defects (article 1491). A clause that excludes or limits the guarantee has no effect if the seller kept quiet about defects in bad faith (article 1490).\n\nOur guide (in Italian) suggests asking the seller whether the home, the cellar or the garage has ever flooded, and having a surveyor of your choice check the structure and the systems. It also lists the questions for the building manager (amministratore), with the reason for each one.",
+        "fonti": [
+          "Italian Civil Code, articles 1490, 1491, 1492 and 1495, text in force read on Normattiva on 31 December 2026; Vicinalia guide on questions to ask the seller before buying, read on 31 December 2026."
+        ],
+        "immagine": "sito/2027-01-01-vizi-casa-otto-giorni-en.jpg",
+        "alt": "Diagram on a pale pink background: a calendar sheet with the number 8 and the words days from discovery, to report the defect to the seller; below, a timeline from handover of the home to discovery of the defect, with the red 8 day stretch, up to one year, when the claim expires; at the bottom two boxes: what you can ask for, cancelling the sale or a lower price, and what the guarantee does not cover."
+      }
     }
   ]
 }
